@@ -4,8 +4,8 @@
  "columns": [
   "TTM",
   "FY2025",
-  "FY2024",
-  "FY2023"
+  "FY2023",
+  null
  ],
  "income": {
   "revenue": [
@@ -33,9 +33,9 @@
    null
   ],
   "epsDiluted": [
-   -20.190265,
-   -18.56,
-   -2.963863,
+   null,
+   null,
+   null,
    null
   ],
   "ebit": [
@@ -51,9 +51,9 @@
    null
   ],
   "dilutedShares": [
-   55669897.0,
-   8680741.0,
-   26175299.0,
+   null,
+   null,
+   null,
    null
   ]
  },
@@ -79,8 +79,8 @@
   "equity": [
    445771000.0,
    458372000.0,
-   115195000.0,
-   71282000.0
+   71282000.0,
+   null
   ]
  },
  "cashflow": {
@@ -124,5 +124,5 @@
  "revCagr3y": null,
  "fcfGrowth": null,
  "cur": "USD",
- "updated": "2026-11-29T10:21:33.050001Z"
+ "updated": "2026-12-04T03:10:31.052505Z"
 }

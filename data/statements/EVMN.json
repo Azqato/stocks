@@ -4,7 +4,7 @@
  "columns": [
   "TTM",
   "FY2025",
-  "FY2024",
+  null,
   null
  ],
  "income": {
@@ -33,9 +33,9 @@
    null
   ],
   "epsDiluted": [
-   -12.270256,
-   -11.22,
-   -4.269224,
+   null,
+   null,
+   null,
    null
   ],
   "ebit": [
@@ -51,9 +51,9 @@
    null
   ],
   "dilutedShares": [
-   36382971.0,
-   6136636.0,
-   16000096.0,
+   null,
+   null,
+   null,
    null
   ]
  },
@@ -73,7 +73,7 @@
   "totalDebt": [
    7723000.0,
    1713000.0,
-   1022000.0,
+   null,
    null
   ],
   "equity": [
@@ -124,5 +124,5 @@
  "revCagr3y": null,
  "fcfGrowth": null,
  "cur": "USD",
- "updated": "2026-11-29T10:21:33.050001Z"
+ "updated": "2026-12-04T03:10:31.052505Z"
 }
