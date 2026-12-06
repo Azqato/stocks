@@ -28,10 +28,6 @@
     "n": "Advanced Micro Devices"
   },
   {
-    "t": "AES",
-    "n": "AES"
-  },
-  {
     "t": "AFL",
     "n": "Aflac"
   },
@@ -242,10 +238,6 @@
   {
     "t": "BBY",
     "n": "Best Buy"
-  },
-  {
-    "t": "TECH",
-    "n": "Bio-Techne"
   },
   {
     "t": "BIIB",
@@ -1568,6 +1560,10 @@
     "n": "Robinhood Markets"
   },
   {
+    "t": "RKT",
+    "n": "ROCKET COS INC CLASS A"
+  },
+  {
     "t": "ROK",
     "n": "Rockwell Automation"
   },
@@ -1622,6 +1618,10 @@
   {
     "t": "NOW",
     "n": "ServiceNow"
+  },
+  {
+    "t": "SN",
+    "n": "SHARKNINJA"
   },
   {
     "t": "SHW",
