@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:32:08.612333+00:00",
+  "updated": "2026-12-07T17:39:30.335172+00:00",
   "source": "yahoo",
   "method": "Total market cap / total earnings, losses netted (trailing: each loss capped at 5% of market cap); profits only if the net is not positive. Trailing uses the last 12 months; forward uses the average of this and next fiscal year's analyst EPS estimates. The Dow is price-weighted.",
   "indices": [
@@ -10,9 +10,9 @@
       "members": 500,
       "trailingCount": 476,
       "forwardCount": 496,
-      "trailingPE": 23.02,
-      "forwardPE": 18.16,
-      "growthPct": 26.8
+      "trailingPE": 23.03,
+      "forwardPE": 18.18,
+      "growthPct": 26.7
     },
     {
       "key": "nasdaq100",
@@ -21,9 +21,9 @@
       "members": 100,
       "trailingCount": 91,
       "forwardCount": 96,
-      "trailingPE": 26.61,
-      "forwardPE": 19.03,
-      "growthPct": 39.8
+      "trailingPE": 26.44,
+      "forwardPE": 18.87,
+      "growthPct": 40.2
     },
     {
       "key": "dow",
@@ -32,19 +32,19 @@
       "members": 30,
       "trailingCount": 30,
       "forwardCount": 30,
-      "trailingPE": 18.93,
+      "trailingPE": 18.92,
       "forwardPE": 18.17,
-      "growthPct": 4.2
+      "growthPct": 4.1
     },
     {
       "key": "russell2000",
       "name": "Russell 2000",
       "weighting": "cap",
       "members": 1984,
-      "trailingCount": 1151,
-      "forwardCount": 1313,
-      "trailingPE": 29.32,
-      "forwardPE": 25.93,
+      "trailingCount": 1148,
+      "forwardCount": 1305,
+      "trailingPE": 30.0,
+      "forwardPE": 26.53,
       "growthPct": 13.1
     }
   ]
