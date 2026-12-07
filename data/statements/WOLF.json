@@ -3,104 +3,104 @@
  "source": "yahoo",
  "columns": [
   "TTM",
+  "FY2026",
   "FY2025",
-  "FY2024",
-  null
+  "FY2024"
  ],
  "income": {
   "revenue": [
    null,
+   null,
    757600000.0,
-   807200000.0,
-   null
+   807200000.0
   ],
   "grossProfit": [
    null,
+   null,
    -121600000.0,
-   77400000.0,
-   null
+   77400000.0
   ],
   "operatingIncome": [
    null,
+   null,
    -573500000.0,
-   -425800000.0,
-   null
+   -425800000.0
   ],
   "netIncome": [
    null,
+   null,
    -1609200000.0,
-   -864200000.0,
-   null
+   -864200000.0
   ],
   "epsDiluted": [
    null,
-   null,
-   null,
-   null
+   -9.14338,
+   -11.39,
+   -6.88
   ],
   "ebit": [
    null,
+   null,
    -1303700000.0,
-   -326200000.0,
-   null
+   -326200000.0
   ],
   "interestExpense": [
    null,
+   null,
    315200000.0,
-   246300000.0,
-   null
+   246300000.0
   ],
   "dilutedShares": [
-   null,
-   null,
-   null,
-   null
+   53021000.0,
+   51972101.0,
+   141320000.0,
+   125693000.0
   ]
  },
  "balance": {
   "cash": [
    411300000.0,
+   576300000.0,
    467200000.0,
-   null,
    null
   ],
   "totalAssets": [
    2875500000.0,
+   3004900000.0,
    6854400000.0,
-   null,
    null
   ],
   "totalDebt": [
    1786600000.0,
+   1796200000.0,
    6696300000.0,
-   null,
    null
   ],
   "equity": [
    804000000.0,
+   930200000.0,
    -447100000.0,
-   null,
    null
   ]
  },
  "cashflow": {
   "operatingCashFlow": [
    null,
+   null,
    -711700000.0,
-   -725600000.0,
-   null
+   -725600000.0
   ],
   "capex": [
    null,
+   null,
    -1036300000.0,
-   -2101400000.0,
-   null
+   -2101400000.0
   ],
   "freeCashFlow": [
    null,
+   null,
    -1748000000.0,
-   -2827000000.0,
-   null
+   -2827000000.0
   ],
   "dividendsPaid": [
    null,
@@ -116,13 +116,14 @@
   ],
   "stockComp": [
    null,
+   null,
    73300000.0,
-   84900000.0,
-   null
+   84900000.0
   ]
  },
  "revCagr3y": null,
  "fcfGrowth": null,
  "cur": "USD",
- "updated": "2026-12-03T00:26:32.412194Z"
+ "noStatements": true,
+ "updated": "2026-12-07T11:31:32.630479Z"
 }
