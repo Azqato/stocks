@@ -11,7 +11,7 @@
   "revenue": [
    14825000.0,
    51174000.0,
-   27413000.0,
+   27407000.0,
    null
   ],
   "grossProfit": [
@@ -33,7 +33,7 @@
    null
   ],
   "epsDiluted": [
-   -2.304392,
+   null,
    null,
    null,
    null
@@ -51,7 +51,7 @@
    null
   ],
   "dilutedShares": [
-   18936886.0,
+   null,
    null,
    null,
    null
@@ -124,5 +124,5 @@
  "revCagr3y": null,
  "fcfGrowth": null,
  "cur": "USD",
- "updated": "2026-12-05T10:40:39.847610Z"
+ "updated": "2026-12-09T14:49:57.107956Z"
 }
