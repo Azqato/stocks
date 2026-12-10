@@ -35,8 +35,8 @@
   "epsDiluted": [
    null,
    null,
-   1.64,
-   1.61
+   null,
+   null
   ],
   "ebit": [
    314300000.0,
@@ -53,8 +53,8 @@
   "dilutedShares": [
    null,
    null,
-   128600000.0,
-   131000000.0
+   null,
+   null
   ]
  },
  "balance": {
@@ -124,5 +124,5 @@
  "revCagr3y": 12.664045443055372,
  "fcfGrowth": 436.3157894736842,
  "cur": "USD",
- "updated": "2026-12-07T11:31:32.630479Z"
+ "updated": "2026-12-10T16:50:48.961406Z"
 }
