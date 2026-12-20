@@ -4,12 +4,12 @@
     "n": "Apple"
   },
   {
-    "t": "NVDA",
-    "n": "Nvidia"
-  },
-  {
     "t": "MSFT",
     "n": "Microsoft"
+  },
+  {
+    "t": "NVDA",
+    "n": "Nvidia"
   },
   {
     "t": "GOOGL",
@@ -36,12 +36,12 @@
     "n": "Tesla"
   },
   {
-    "t": "AMD",
-    "n": "Advanced Micro Devices"
-  },
-  {
     "t": "V",
     "n": "Visa"
+  },
+  {
+    "t": "AMD",
+    "n": "Advanced Micro Devices"
   },
   {
     "t": "MA",
@@ -56,40 +56,36 @@
     "n": "Palantir Technologies"
   },
   {
-    "t": "AMAT",
-    "n": "Applied Materials"
-  },
-  {
     "t": "PANW",
     "n": "Palo Alto Networks"
-  },
-  {
-    "t": "LRCX",
-    "n": "Lam Research"
   },
   {
     "t": "INTC",
     "n": "Intel"
   },
   {
+    "t": "AMAT",
+    "n": "Applied Materials"
+  },
+  {
     "t": "NFLX",
     "n": "Netflix"
+  },
+  {
+    "t": "LRCX",
+    "n": "Lam Research"
   },
   {
     "t": "CRWD",
     "n": "CrowdStrike"
   },
   {
-    "t": "GEV",
-    "n": "GE Vernova"
-  },
-  {
     "t": "ORCL",
     "n": "Oracle"
   },
   {
-    "t": "KLAC",
-    "n": "KLA"
+    "t": "GEV",
+    "n": "GE Vernova"
   },
   {
     "t": "APH",
@@ -100,100 +96,88 @@
     "n": "Arista Networks"
   },
   {
-    "t": "MRVL",
-    "n": "Marvell Technology"
+    "t": "KLAC",
+    "n": "KLA"
   },
   {
     "t": "WELL",
     "n": "Welltower"
   },
   {
-    "t": "SNDK",
-    "n": "Sandisk"
+    "t": "GE",
+    "n": "GE Aerospace"
   },
   {
     "t": "TJX",
     "n": "TJX Companies"
   },
   {
-    "t": "GE",
-    "n": "GE Aerospace"
-  },
-  {
     "t": "ISRG",
     "n": "Intuitive Surgical"
-  },
-  {
-    "t": "STX",
-    "n": "Seagate Technology"
-  },
-  {
-    "t": "VRTX",
-    "n": "Vertex Pharmaceuticals"
-  },
-  {
-    "t": "TXN",
-    "n": "Texas Instruments"
   },
   {
     "t": "BA",
     "n": "Boeing"
   },
   {
-    "t": "WDC",
-    "n": "Western Digital"
+    "t": "TXN",
+    "n": "Texas Instruments"
+  },
+  {
+    "t": "VRTX",
+    "n": "Vertex Pharmaceuticals"
+  },
+  {
+    "t": "STX",
+    "n": "Seagate Technology"
+  },
+  {
+    "t": "MRVL",
+    "n": "Marvell Technology"
   },
   {
     "t": "SBUX",
     "n": "Starbucks"
   },
   {
+    "t": "ANT",
+    "n": "Anthropic PBC"
+  },
+  {
+    "t": "APP",
+    "n": "AppLovin"
+  },
+  {
     "t": "BKNG",
     "n": "Booking Holdings"
   },
   {
-    "t": "NOW",
-    "n": "ServiceNow"
-  },
-  {
-    "t": "SNOW",
-    "n": "Snowflake"
-  },
-  {
-    "t": "EQIX",
-    "n": "Equinix"
-  },
-  {
-    "t": "GLW",
-    "n": "Corning"
-  },
-  {
-    "t": "PWR",
-    "n": "Quanta Services"
-  },
-  {
-    "t": "CDNS",
-    "n": "Cadence Design Systems"
-  },
-  {
-    "t": "SNPS",
-    "n": "Synopsys"
-  },
-  {
-    "t": "MCD",
-    "n": "McDonald's"
+    "t": "WDC",
+    "n": "Western Digital"
   },
   {
     "t": "NET",
     "n": "Cloudflare Inc. Class A"
   },
   {
-    "t": "VRT",
-    "n": "Vertiv"
+    "t": "SNDK",
+    "n": "Sandisk"
   },
   {
-    "t": "MAR",
-    "n": "Marriott International"
+    "t": "MCD",
+    "n": "McDonald's"
+  },
+  {
+    "t": "EQIX",
+    "n": "Equinix"
+  },
+  {
+    "t": "SNOW",
+    "n": "Snowflake"
+  },
+  {
+    "t": "NOW",
+    "n": "ServiceNow"
   },
   {
     "t": "FTNT",
@@ -204,124 +188,152 @@
     "n": "Motorola Solutions"
   },
   {
-    "t": "HLT",
-    "n": "Hilton Worldwide"
-  },
-  {
-    "t": "DDOG",
-    "n": "Datadog"
-  },
-  {
-    "t": "SPCX",
-    "n": "Space Exploration Technologies Corp. Class A"
-  },
-  {
-    "t": "ECL",
-    "n": "Ecolab"
+    "t": "PWR",
+    "n": "Quanta Services"
   },
   {
     "t": "HWM",
     "n": "Howmet Aerospace"
   },
   {
+    "t": "MAR",
+    "n": "Marriott International"
+  },
+  {
+    "t": "CDNS",
+    "n": "Cadence Design Systems"
+  },
+  {
+    "t": "GLW",
+    "n": "Corning"
+  },
+  {
+    "t": "HLT",
+    "n": "Hilton Worldwide"
+  },
+  {
+    "t": "SPCX",
+    "n": "Space Exploration Technologies Corp. Class A"
+  },
+  {
+    "t": "SNPS",
+    "n": "Synopsys"
+  },
+  {
+    "t": "ECL",
+    "n": "Ecolab"
+  },
+  {
     "t": "CTAS",
     "n": "Cintas"
-  },
-  {
-    "t": "LITE",
-    "n": "Lumentum"
-  },
-  {
-    "t": "MCO",
-    "n": "Moody's"
   },
   {
     "t": "ORLY",
     "n": "O\u2019Reilly Automotive"
   },
   {
-    "t": "TRGP",
-    "n": "Targa Resources"
-  },
-  {
-    "t": "DASH",
-    "n": "DoorDash"
-  },
-  {
     "t": "ABNB",
     "n": "Airbnb"
   },
   {
-    "t": "MNST",
-    "n": "Monster Beverage"
+    "t": "VRT",
+    "n": "Vertiv"
   },
   {
-    "t": "HOOD",
-    "n": "Robinhood Markets"
+    "t": "MCO",
+    "n": "Moody's"
   },
   {
     "t": "TDG",
     "n": "TransDigm Group"
   },
   {
-    "t": "APP",
-    "n": "AppLovin"
+    "t": "DASH",
+    "n": "DoorDash"
   },
   {
     "t": "GWW",
     "n": "W. W. Grainger"
   },
   {
-    "t": "DELL",
-    "n": "Dell Technologies"
-  },
-  {
-    "t": "FAST",
-    "n": "Fastenal"
+    "t": "TRGP",
+    "n": "Targa Resources"
   },
   {
     "t": "MPWR",
     "n": "Monolithic Power Systems"
   },
   {
-    "t": "BE",
-    "n": "Bloom Energy Corp. Class A"
+    "t": "FAST",
+    "n": "Fastenal"
   },
   {
-    "t": "ADSK",
-    "n": "Autodesk"
+    "t": "MNST",
+    "n": "Monster Beverage"
   },
   {
-    "t": "AZO",
-    "n": "AutoZone"
-  },
-  {
-    "t": "WCN",
-    "n": "Waste Connections"
-  },
-  {
-    "t": "VEEV",
-    "n": "Veeva Systems"
-  },
-  {
-    "t": "CVNA",
-    "n": "Carvana"
-  },
-  {
-    "t": "CIEN",
-    "n": "Ciena"
+    "t": "DDOG",
+    "n": "Datadog"
   },
   {
     "t": "IDXX",
     "n": "Idexx Laboratories"
   },
   {
+    "t": "BE",
+    "n": "Bloom Energy Corp. Class A"
+  },
+  {
+    "t": "HOOD",
+    "n": "Robinhood Markets"
+  },
+  {
+    "t": "AZO",
+    "n": "AutoZone"
+  },
+  {
+    "t": "ADSK",
+    "n": "Autodesk"
+  },
+  {
+    "t": "LITE",
+    "n": "Lumentum"
+  },
+  {
+    "t": "COHR",
+    "n": "Coherent"
+  },
+  {
+    "t": "CVNA",
+    "n": "Carvana"
+  },
+  {
+    "t": "DELL",
+    "n": "Dell Technologies"
+  },
+  {
+    "t": "CMG",
+    "n": "Chipotle Mexican Grill"
+  },
+  {
+    "t": "WCN",
+    "n": "Waste Connections"
+  },
+  {
     "t": "BX",
     "n": "Blackstone"
   },
   {
+    "t": "TTWO",
+    "n": "Take-Two Interactive"
+  },
+  {
     "t": "YUM",
     "n": "Yum! Brands"
+  },
+  {
+    "t": "XYZ",
+    "n": "Block"
   },
   {
     "t": "MSCI",
@@ -336,60 +348,44 @@
     "n": "Royal Caribbean Cruises"
   },
   {
+    "t": "CIEN",
+    "n": "Ciena"
+  },
+  {
+    "t": "VEEV",
+    "n": "Veeva Systems"
+  },
+  {
     "t": "TER",
     "n": "Teradyne"
-  },
-  {
-    "t": "XYZ",
-    "n": "Block"
-  },
-  {
-    "t": "CMG",
-    "n": "Chipotle Mexican Grill"
-  },
-  {
-    "t": "WDAY",
-    "n": "Workday"
-  },
-  {
-    "t": "ALAB",
-    "n": "Astera Labs"
-  },
-  {
-    "t": "COHR",
-    "n": "Coherent"
   },
   {
     "t": "VMC",
     "n": "Vulcan Materials Co"
   },
   {
+    "t": "RBLX",
+    "n": "ROBLOX"
+  },
+  {
+    "t": "ALAB",
+    "n": "Astera Labs"
+  },
+  {
+    "t": "WDAY",
+    "n": "Workday"
+  },
+  {
     "t": "MTD",
     "n": "Mettler-Toledo International"
-  },
-  {
-    "t": "TTWO",
-    "n": "Take-Two Interactive"
-  },
-  {
-    "t": "ODFL",
-    "n": "Old Dominion"
-  },
-  {
-    "t": "AXON",
-    "n": "Axon Enterprise"
   },
   {
     "t": "RKLB",
     "n": "Rocket Lab"
   },
   {
-    "t": "WST",
-    "n": "West Pharmaceutical Services"
-  },
-  {
-    "t": "TEAM",
-    "n": "Atlassian"
+    "t": "ODFL",
+    "n": "Old Dominion"
   },
   {
     "t": "DXCM",
@@ -398,5 +394,9 @@
   {
     "t": "LYV",
     "n": "Live Nation Entertainment"
+  },
+  {
+    "t": "ARES",
+    "n": "Ares Management"
   }
 ]

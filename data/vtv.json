@@ -1,15 +1,15 @@
 [
   {
-    "t": "MU",
-    "n": "Micron Technology"
+    "t": "BRK.B",
+    "n": "Berkshire Hathaway"
   },
   {
     "t": "JPM",
     "n": "JPMorgan Chase"
   },
   {
-    "t": "BRK.B",
-    "n": "Berkshire Hathaway"
+    "t": "MU",
+    "n": "Micron Technology"
   },
   {
     "t": "XOM",
@@ -28,60 +28,64 @@
     "n": "AbbVie"
   },
   {
-    "t": "CVX",
-    "n": "Chevron"
-  },
-  {
     "t": "PG",
     "n": "Procter & Gamble"
   },
   {
-    "t": "CSCO",
-    "n": "Cisco"
-  },
-  {
-    "t": "MRK",
-    "n": "Merck & Co."
-  },
-  {
-    "t": "UNH",
-    "n": "UnitedHealth Group"
+    "t": "CVX",
+    "n": "Chevron"
   },
   {
     "t": "KO",
     "n": "Coca-Cola Company (The)"
   },
   {
+    "t": "HD",
+    "n": "Home Depot (The)"
+  },
+  {
+    "t": "MRK",
+    "n": "Merck & Co."
+  },
+  {
+    "t": "CSCO",
+    "n": "Cisco"
+  },
+  {
     "t": "BAC",
     "n": "Bank of America"
   },
   {
-    "t": "HD",
-    "n": "Home Depot (The)"
+    "t": "UNH",
+    "n": "UnitedHealth Group"
   },
   {
     "t": "PM",
     "n": "Philip Morris International"
   },
   {
-    "t": "CAT",
-    "n": "Caterpillar"
-  },
-  {
     "t": "RTX",
     "n": "RTX"
+  },
+  {
+    "t": "CAT",
+    "n": "Caterpillar"
   },
   {
     "t": "TMO",
     "n": "Thermo Fisher Scientific"
   },
   {
+    "t": "AMGN",
+    "n": "Amgen"
+  },
+  {
     "t": "WFC",
     "n": "Wells Fargo"
   },
   {
-    "t": "AMGN",
-    "n": "Amgen"
+    "t": "LIN",
+    "n": "Linde"
   },
   {
     "t": "GS",
@@ -92,60 +96,48 @@
     "n": "IBM"
   },
   {
-    "t": "LIN",
-    "n": "Linde"
-  },
-  {
-    "t": "MS",
-    "n": "Morgan Stanley"
+    "t": "DIS",
+    "n": "Walt Disney Company (The)"
   },
   {
     "t": "GILD",
     "n": "Gilead Sciences"
   },
   {
-    "t": "C",
-    "n": "Citigroup"
-  },
-  {
-    "t": "ADI",
-    "n": "Analog Devices"
-  },
-  {
-    "t": "DIS",
-    "n": "Walt Disney Company (The)"
-  },
-  {
-    "t": "PEP",
-    "n": "PepsiCo"
+    "t": "MS",
+    "n": "Morgan Stanley"
   },
   {
     "t": "VZ",
     "n": "Verizon"
   },
   {
-    "t": "COP",
-    "n": "ConocoPhillips"
+    "t": "C",
+    "n": "Citigroup"
+  },
+  {
+    "t": "PEP",
+    "n": "PepsiCo"
   },
   {
     "t": "ABT",
     "n": "Abbott Laboratories"
   },
   {
+    "t": "QCOM",
+    "n": "Qualcomm"
+  },
+  {
     "t": "UNP",
     "n": "Union Pacific"
   },
   {
-    "t": "CRM",
-    "n": "Salesforce"
+    "t": "GE",
+    "n": "GE Aerospace"
   },
   {
-    "t": "PFE",
-    "n": "Pfizer"
-  },
-  {
-    "t": "QCOM",
-    "n": "Qualcomm"
+    "t": "ADI",
+    "n": "Analog Devices"
   },
   {
     "t": "DE",
@@ -156,28 +148,20 @@
     "n": "NextEra Energy"
   },
   {
-    "t": "AXP",
-    "n": "American Express"
+    "t": "COP",
+    "n": "ConocoPhillips"
+  },
+  {
+    "t": "PFE",
+    "n": "Pfizer"
   },
   {
     "t": "BLK",
     "n": "BlackRock"
   },
   {
-    "t": "ACN",
-    "n": "Accenture"
-  },
-  {
-    "t": "GE",
-    "n": "GE Aerospace"
-  },
-  {
-    "t": "LMT",
-    "n": "Lockheed Martin"
-  },
-  {
-    "t": "DHR",
-    "n": "Danaher"
+    "t": "AXP",
+    "n": "American Express"
   },
   {
     "t": "T",
@@ -188,20 +172,48 @@
     "n": "Charles Schwab"
   },
   {
-    "t": "ETN",
-    "n": "Eaton"
+    "t": "CRM",
+    "n": "Salesforce"
   },
   {
-    "t": "TXN",
-    "n": "Texas Instruments"
+    "t": "ACN",
+    "n": "Accenture"
+  },
+  {
+    "t": "DHR",
+    "n": "Danaher"
+  },
+  {
+    "t": "LMT",
+    "n": "Lockheed Martin"
   },
   {
     "t": "PGR",
     "n": "Progressive"
   },
   {
+    "t": "LOW",
+    "n": "Lowe's"
+  },
+  {
     "t": "SPGI",
     "n": "S&P Global"
+  },
+  {
+    "t": "CB",
+    "n": "Chubb Limited"
+  },
+  {
+    "t": "TXN",
+    "n": "Texas Instruments"
+  },
+  {
+    "t": "ETN",
+    "n": "Eaton"
+  },
+  {
+    "t": "UBER",
+    "n": "Uber Technologies"
   },
   {
     "t": "MO",
@@ -212,84 +224,92 @@
     "n": "Bristol Myers Squibb"
   },
   {
-    "t": "UBER",
-    "n": "Uber Technologies"
-  },
-  {
-    "t": "CB",
-    "n": "Chubb Limited"
-  },
-  {
-    "t": "COF",
-    "n": "Capital One"
-  },
-  {
-    "t": "MPC",
-    "n": "Marathon Petroleum"
-  },
-  {
-    "t": "PLD",
-    "n": "Prologis"
-  },
-  {
-    "t": "MDT",
-    "n": "Medtronic"
-  },
-  {
-    "t": "LOW",
-    "n": "Lowe's"
+    "t": "MCK",
+    "n": "McKesson"
   },
   {
     "t": "ADP",
     "n": "Automatic Data Processing"
   },
   {
-    "t": "MCK",
-    "n": "McKesson"
-  },
-  {
-    "t": "CVS",
-    "n": "CVS Health"
-  },
-  {
-    "t": "VLO",
-    "n": "Valero Energy"
+    "t": "PLD",
+    "n": "Prologis"
   },
   {
     "t": "PH",
     "n": "Parker Hannifin"
   },
   {
-    "t": "PSX",
-    "n": "Phillips 66"
-  },
-  {
-    "t": "NEM",
-    "n": "Newmont"
+    "t": "MDT",
+    "n": "Medtronic"
   },
   {
     "t": "CME",
     "n": "CME Group"
   },
   {
+    "t": "SYK",
+    "n": "Stryker"
+  },
+  {
+    "t": "COF",
+    "n": "Capital One"
+  },
+  {
+    "t": "NEM",
+    "n": "Newmont"
+  },
+  {
     "t": "SO",
     "n": "Southern"
   },
   {
-    "t": "SYK",
-    "n": "Stryker"
+    "t": "CVS",
+    "n": "CVS Health"
+  },
+  {
+    "t": "MPC",
+    "n": "Marathon Petroleum"
+  },
+  {
+    "t": "MRSH",
+    "n": "Marsh McLennan"
+  },
+  {
+    "t": "DUK",
+    "n": "Duke Energy"
   },
   {
     "t": "BNY",
     "n": "BNY Mellon"
   },
   {
-    "t": "ADBE",
-    "n": "Adobe"
+    "t": "ICE",
+    "n": "Intercontinental Exchange"
   },
   {
-    "t": "DUK",
-    "n": "Duke Energy"
+    "t": "MCD",
+    "n": "McDonald's"
+  },
+  {
+    "t": "PSX",
+    "n": "Phillips 66"
+  },
+  {
+    "t": "REGN",
+    "n": "Regeneron Pharmaceuticals"
+  },
+  {
+    "t": "MMM",
+    "n": "3M"
+  },
+  {
+    "t": "WM",
+    "n": "Waste Management"
+  },
+  {
+    "t": "VLO",
+    "n": "Valero Energy"
   },
   {
     "t": "CSX",
@@ -300,103 +320,83 @@
     "n": "General Dynamics"
   },
   {
-    "t": "MRSH",
-    "n": "Marsh McLennan"
-  },
-  {
-    "t": "ICE",
-    "n": "Intercontinental Exchange"
-  },
-  {
-    "t": "REGN",
-    "n": "Regeneron Pharmaceuticals"
-  },
-  {
-    "t": "WM",
-    "n": "Waste Management"
-  },
-  {
-    "t": "INTU",
-    "n": "Intuit"
-  },
-  {
     "t": "USB",
     "n": "U.S. Bancorp"
-  },
-  {
-    "t": "EMR",
-    "n": "Emerson Electric"
-  },
-  {
-    "t": "MCD",
-    "n": "McDonald's"
-  },
-  {
-    "t": "WMB",
-    "n": "Williams Companies"
-  },
-  {
-    "t": "PNC",
-    "n": "PNC Financial Services"
-  },
-  {
-    "t": "JCI",
-    "n": "Johnson Controls"
   },
   {
     "t": "TT",
     "n": "Trane Technologies"
   },
   {
-    "t": "MMM",
-    "n": "3M"
-  },
-  {
-    "t": "FCX",
-    "n": "Freeport-McMoRan"
-  },
-  {
-    "t": "CEG",
-    "n": "Constellation Energy"
-  },
-  {
-    "t": "ELV",
-    "n": "Elevance Health"
-  },
-  {
-    "t": "AMT",
-    "n": "American Tower"
-  },
-  {
-    "t": "EOG",
-    "n": "EOG Resources"
-  },
-  {
-    "t": "MDLZ",
-    "n": "Mondelez International"
-  },
-  {
-    "t": "TRV",
-    "n": "Travelers Cos Inc/The"
+    "t": "EMR",
+    "n": "Emerson Electric"
   },
   {
     "t": "CMCSA",
     "n": "Comcast"
   },
   {
-    "t": "UPS",
-    "n": "United Parcel Service"
+    "t": "ADBE",
+    "n": "Adobe"
+  },
+  {
+    "t": "PNC",
+    "n": "PNC Financial Services"
   },
   {
     "t": "SHW",
     "n": "Sherwin-Williams Co/The"
   },
   {
-    "t": "SLB",
-    "n": "SLB"
+    "t": "AMT",
+    "n": "American Tower"
+  },
+  {
+    "t": "MDLZ",
+    "n": "Mondelez International"
+  },
+  {
+    "t": "UPS",
+    "n": "United Parcel Service"
+  },
+  {
+    "t": "JCI",
+    "n": "Johnson Controls"
+  },
+  {
+    "t": "TRV",
+    "n": "Travelers Cos Inc/The"
+  },
+  {
+    "t": "WMB",
+    "n": "Williams Companies"
+  },
+  {
+    "t": "ELV",
+    "n": "Elevance Health"
+  },
+  {
+    "t": "CEG",
+    "n": "Constellation Energy"
+  },
+  {
+    "t": "EOG",
+    "n": "EOG Resources"
   },
   {
     "t": "NOC",
     "n": "Northrop Grumman"
+  },
+  {
+    "t": "CL",
+    "n": "Colgate-Palmolive Co"
+  },
+  {
+    "t": "TGT",
+    "n": "Target"
+  },
+  {
+    "t": "ITW",
+    "n": "Illinois Tool Works"
   }
 ]
