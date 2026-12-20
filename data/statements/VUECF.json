@@ -3,7 +3,7 @@
  "source": "yahoo",
  "columns": [
   "TTM",
-  "FY2026",
+  null,
   null,
   null
  ],
@@ -33,8 +33,8 @@
    null
   ],
   "epsDiluted": [
-   -0.39,
-   -0.39,
+   null,
+   null,
    null,
    null
   ],
@@ -51,8 +51,8 @@
    null
   ],
   "dilutedShares": [
-   30633721.0,
-   30633721.0,
+   null,
+   null,
    null,
    null
   ]
@@ -124,5 +124,5 @@
  "revCagr3y": null,
  "fcfGrowth": null,
  "cur": "CAD",
- "updated": "2026-11-19T10:19:22.739449Z"
+ "updated": "2026-12-20T08:08:20.839708Z"
 }
