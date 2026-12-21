@@ -10,7 +10,7 @@
  "income": {
   "revenue": [
    0.0,
-   null,
+   0.0,
    null,
    null
   ],
@@ -28,7 +28,7 @@
   ],
   "netIncome": [
    -62217000.0,
-   null,
+   -66052000.0,
    null,
    null
   ],
@@ -60,13 +60,13 @@
  "balance": {
   "cash": [
    121291000.0,
-   null,
+   89161000.0,
    null,
    null
   ],
   "totalAssets": [
    514450000.0,
-   null,
+   89350000.0,
    null,
    null
   ],
@@ -86,19 +86,19 @@
  "cashflow": {
   "operatingCashFlow": [
    -47783000.0,
-   null,
+   -2014000.0,
    null,
    null
   ],
   "capex": [
    -3863000.0,
-   null,
+   -33569000.0,
    null,
    null
   ],
   "freeCashFlow": [
    -51646000.0,
-   null,
+   -35583000.0,
    null,
    null
   ],
@@ -116,7 +116,7 @@
   ],
   "stockComp": [
    11957000.0,
-   null,
+   176000.0,
    null,
    null
   ]
@@ -124,5 +124,5 @@
  "revCagr3y": null,
  "fcfGrowth": null,
  "cur": "USD",
- "updated": "2026-12-17T08:25:49.880500Z"
+ "updated": "2026-12-21T08:51:45.473781Z"
 }
