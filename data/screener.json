@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:59:34.064797Z",
+  "updated": "2026-12-21T00:29:35.339953Z",
   "source": "yahoo",
   "stocks": {
     "ADBE": {
@@ -51,15 +51,15 @@
       "shortFloat": 5.12,
       "heldInsiders": 0.26,
       "heldInstitutions": 87.768,
-      "targetMean": 233.00061,
+      "targetMean": 232.39455,
       "analystRating": 2.95,
       "analystCount": 33.0,
       "high52": 359.67,
       "low52": 190.12,
       "ma200": 241.89854,
       "change52w": -42.63698,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AMD": {
       "t": "AMD",
@@ -111,14 +111,14 @@
       "heldInsiders": 0.44,
       "heldInstitutions": 75.319,
       "targetMean": 643.1306,
-      "analystRating": 1.33333,
+      "analystRating": 1.35185,
       "analystCount": 49.0,
       "high52": 658.52,
       "low52": 188.22,
       "ma200": 452.3473,
       "change52w": 138.58571,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ABNB": {
       "t": "ABNB",
@@ -176,8 +176,8 @@
       "low52": 115.53,
       "ma200": 155.62863,
       "change52w": 34.62578,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ALNY": {
       "t": "ALNY",
@@ -235,8 +235,8 @@
       "low52": 143.4,
       "ma200": 255.80565,
       "change52w": -57.724476,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "GOOGL": {
       "t": "GOOGL",
@@ -260,7 +260,7 @@
       "epsFwd": 80.7,
       "revFwd": 24.02,
       "pegFwd": 0.49,
-      "peTTM": 14.751436,
+      "peTTM": 14.614071,
       "psTTM": 7.3719945,
       "evEbitda": 18.199,
       "divYield": 0.31,
@@ -274,7 +274,7 @@
       "netIncome": 235310006272.0,
       "ev": 3376187965440.0,
       "fcf": -1162499968.0,
-      "eps": 19.15,
+      "eps": 19.33,
       "pb": 5.2658167,
       "evRevenue": 7.167,
       "pegTTM": null,
@@ -294,8 +294,8 @@
       "low52": 259.0,
       "ma200": 334.18924,
       "change52w": -8.809477000000001,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AMZN": {
       "t": "AMZN",
@@ -353,8 +353,8 @@
       "low52": 196.0,
       "ma200": 249.70724,
       "change52w": 15.737867,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AEP": {
       "t": "AEP",
@@ -412,8 +412,8 @@
       "low52": 112.54,
       "ma200": 128.4955,
       "change52w": 8.183563000000001,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AMGN": {
       "t": "AMGN",
@@ -471,8 +471,8 @@
       "low52": 318.21,
       "ma200": 392.5676,
       "change52w": 43.498599999999996,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ADI": {
       "t": "ADI",
@@ -530,8 +530,8 @@
       "low52": 270.46,
       "ma200": 378.4378,
       "change52w": 33.11218,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AAPL": {
       "t": "AAPL",
@@ -589,8 +589,8 @@
       "low52": 243.42,
       "ma200": 310.6487,
       "change52w": 24.648488,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AMAT": {
       "t": "AMAT",
@@ -648,8 +648,8 @@
       "low52": 255.96,
       "ma200": 443.5766,
       "change52w": 26.736413999999996,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "APP": {
       "t": "APP",
@@ -707,8 +707,8 @@
       "low52": 225.19,
       "ma200": 403.9401,
       "change52w": -32.97301,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ARM": {
       "t": "ARM",
@@ -766,16 +766,16 @@
       "low52": 100.02,
       "ma200": 238.49188,
       "change52w": 72.345304,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ASML": {
       "t": "ASML",
       "name": "ASML",
       "price": 1434.43,
       "marketCap": 552854749184.0,
-      "cash": 13587005497.508146,
-      "debt": 2094313579.181235,
+      "cash": 13608783791.853977,
+      "debt": 2097670505.5906813,
       "cur": "USD",
       "prevClose": 1396.2,
       "changePct": 2.7381463973642717,
@@ -792,19 +792,19 @@
       "revFwd": 36.09,
       "pegFwd": 1.6,
       "peTTM": 35.400543,
-      "psTTM": 13.127560011564952,
+      "psTTM": 13.106551825209202,
       "evEbitda": 1886.081,
       "divYield": 0.67,
       "opMargin": 38.551998,
       "roe": 65.636003,
       "debtToEquity": 0.08897000000000001,
       "currentRatio": 1.487,
-      "fcfYield": 2.0019895568989745,
-      "revenue": 42114052321.75309,
-      "ebitda": 17263416873.143703,
-      "netIncome": 14375653764.068146,
-      "ev": 32560206533595.074,
-      "fcf": 11068094343.483698,
+      "fcfYield": 2.005198499285538,
+      "revenue": 42181555954.3767,
+      "ebitda": 17291088001.572044,
+      "netIncome": 14398696164.333977,
+      "ev": 32612396529542.285,
+      "fcf": 11085835133.866392,
       "eps": 40.52,
       "pb": 1231.6719,
       "evRevenue": 773.143,
@@ -818,15 +818,15 @@
       "shortFloat": 0.5499999999999999,
       "heldInsiders": 0.0089999994,
       "heldInstitutions": 20.002002,
-      "targetMean": 1960.0333,
+      "targetMean": 1963.1749,
       "analystRating": 1.36585,
       "analystCount": 16.0,
       "high52": 1999.96,
       "low52": 1050.0,
       "ma200": 1591.1908,
       "change52w": 35.710227,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ALAB": {
       "t": "ALAB",
@@ -884,8 +884,8 @@
       "low52": 97.89,
       "ma200": 265.42776,
       "change52w": 39.39289,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ADSK": {
       "t": "ADSK",
@@ -943,8 +943,8 @@
       "low52": 185.5,
       "ma200": 234.02705,
       "change52w": -25.862813000000003,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ADP": {
       "t": "ADP",
@@ -1002,8 +1002,8 @@
       "low52": 188.16,
       "ma200": 253.63385,
       "change52w": 19.742823,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AXON": {
       "t": "AXON",
@@ -1061,8 +1061,8 @@
       "low52": 289.69,
       "ma200": 452.90866,
       "change52w": -26.554924000000003,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "BKR": {
       "t": "BKR",
@@ -1086,7 +1086,7 @@
       "epsFwd": -3.06,
       "revFwd": 6.959999999999999,
       "pegFwd": 0.44,
-      "peTTM": 16.21993,
+      "peTTM": 15.733334,
       "psTTM": 1.6309432,
       "evEbitda": 11.99,
       "divYield": 2.01,
@@ -1100,7 +1100,7 @@
       "netIncome": 2897999872.0,
       "ev": 60187303936.0,
       "fcf": 5079750144.0,
-      "eps": 2.91,
+      "eps": 3.0,
       "pb": 2.3273015,
       "evRevenue": 2.094,
       "pegTTM": null,
@@ -1120,8 +1120,8 @@
       "low52": 43.34,
       "ma200": 58.3059,
       "change52w": 3.5996437,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "BKNG": {
       "t": "BKNG",
@@ -1179,8 +1179,8 @@
       "low52": 143.55,
       "ma200": 171.95312,
       "change52w": -29.156518,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "AVGO": {
       "t": "AVGO",
@@ -1238,8 +1238,8 @@
       "low52": 278.0,
       "ma200": 368.24326,
       "change52w": 14.526284,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CDNS": {
       "t": "CDNS",
@@ -1297,8 +1297,8 @@
       "low52": 262.75,
       "ma200": 329.5037,
       "change52w": 2.1286606999999997,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CTAS": {
       "t": "CTAS",
@@ -1322,7 +1322,7 @@
       "epsFwd": 13.639999999999999,
       "revFwd": 9.1000006,
       "pegFwd": 3.02,
-      "peTTM": 44.63022,
+      "peTTM": 44.278107,
       "psTTM": 7.539771,
       "evEbitda": 28.845,
       "divYield": 0.92,
@@ -1336,7 +1336,7 @@
       "netIncome": 2108359936.0,
       "ev": 91981733888.0,
       "fcf": 1594820992.0,
-      "eps": 5.03,
+      "eps": 5.07,
       "pb": 17.23267,
       "evRevenue": 7.777,
       "pegTTM": null,
@@ -1356,8 +1356,8 @@
       "low52": 161.16,
       "ma200": 194.93735,
       "change52w": 16.927970000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CSCO": {
       "t": "CSCO",
@@ -1415,16 +1415,16 @@
       "low52": 72.8,
       "ma200": 105.57125,
       "change52w": 67.67379,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CCEP": {
       "t": "CCEP",
       "name": "Coca-Cola Europacific",
       "price": 116.08,
       "marketCap": 50879508480.0,
-      "cash": 2127387234.1999998,
-      "debt": 13004374281.293823,
+      "cash": 2130797173.6,
+      "debt": 13025218689.646591,
       "cur": "USD",
       "prevClose": 116.86,
       "changePct": -0.6674653431456457,
@@ -1440,21 +1440,21 @@
       "epsFwd": 5.2600004,
       "revFwd": 3.94,
       "pegFwd": 0.83,
-      "peTTM": 22.409267,
-      "psTTM": 2.233589145667307,
+      "peTTM": 22.110477,
+      "psTTM": 2.2300147070836687,
       "evEbitda": 17.594,
       "divYield": 2.13,
       "opMargin": 13.568,
       "roe": 23.544,
       "debtToEquity": 1.3906399999999999,
       "currentRatio": 0.889,
-      "fcfYield": 3.3193987041858213,
-      "revenue": 22779260267.581234,
-      "ebitda": 3767203841.581235,
-      "netIncome": 2129521022.8,
-      "ev": 66281973743.341156,
-      "fcf": 1688893745.181235,
-      "eps": 5.18,
+      "fcfYield": 3.3247192909806227,
+      "revenue": 22815772612.79068,
+      "ebitda": 3773242204.7906814,
+      "netIncome": 2132934382.3999999,
+      "ev": 66388215573.76286,
+      "fcf": 1691600833.5906816,
+      "eps": 5.25,
       "pb": 5.5317388,
       "evRevenue": 2.91,
       "pegTTM": null,
@@ -1467,15 +1467,15 @@
       "shortFloat": 9.21,
       "heldInsiders": 56.111,
       "heldInstitutions": 38.901,
-      "targetMean": 117.86559,
+      "targetMean": 118.05451,
       "analystRating": 2.07692,
       "analystCount": 12.0,
       "high52": 123.02,
       "low52": 84.66,
       "ma200": 103.98695,
       "change52w": 27.043889999999998,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CMCSA": {
       "t": "CMCSA",
@@ -1533,8 +1533,8 @@
       "low52": 20.48,
       "ma200": 25.20275,
       "change52w": -2.9270649,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CEG": {
       "t": "CEG",
@@ -1592,8 +1592,8 @@
       "low52": 225.43,
       "ma200": 273.15546,
       "change52w": -23.515272,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CPRT": {
       "t": "CPRT",
@@ -1651,8 +1651,8 @@
       "low52": 25.72,
       "ma200": 31.0914,
       "change52w": -17.911583,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CRWV": {
       "t": "CRWV",
@@ -1710,8 +1710,8 @@
       "low52": 37.4,
       "ma200": 83.87602,
       "change52w": -34.563243,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "COST": {
       "t": "COST",
@@ -1735,7 +1735,7 @@
       "epsFwd": 10.100000000000001,
       "revFwd": 9.24,
       "pegFwd": 3.44,
-      "peTTM": 46.51564,
+      "peTTM": 47.49179,
       "psTTM": 1.482529,
       "evEbitda": 31.024,
       "divYield": 0.58,
@@ -1749,7 +1749,7 @@
       "netIncome": 9738999808.0,
       "ev": 447279824896.0,
       "fcf": 19721000960.0,
-      "eps": 22.38,
+      "eps": 21.92,
       "pb": 19.35845,
       "evRevenue": 1.435,
       "pegTTM": null,
@@ -1769,8 +1769,8 @@
       "low52": 846.8,
       "ma200": 985.9957,
       "change52w": 22.472942,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CRWD": {
       "t": "CRWD",
@@ -1821,15 +1821,15 @@
       "shortFloat": 2.93,
       "heldInsiders": 1.3350001,
       "heldInstitutions": 77.98999500000001,
-      "targetMean": 256.42245,
+      "targetMean": 256.72858,
       "analystRating": 1.58,
       "analystCount": 49.0,
       "high52": 286.99,
       "low52": 85.68,
       "ma200": 189.25552,
       "change52w": 111.23483,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "CSX": {
       "t": "CSX",
@@ -1853,7 +1853,7 @@
       "epsFwd": 33.69,
       "revFwd": 9.4399996,
       "pegFwd": 6.4,
-      "peTTM": 25.067709,
+      "peTTM": 25.465609,
       "psTTM": 5.93781,
       "evEbitda": 14.918,
       "divYield": 1.19,
@@ -1867,7 +1867,7 @@
       "netIncome": 3580999936.0,
       "ev": 106500505600.0,
       "fcf": 2421499904.0,
-      "eps": 1.92,
+      "eps": 1.89,
       "pb": 6.1673503,
       "evRevenue": 7.128,
       "pegTTM": null,
@@ -1887,8 +1887,8 @@
       "low52": 34.79,
       "ma200": 47.40005,
       "change52w": 31.71866,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "DDOG": {
       "t": "DDOG",
@@ -1946,8 +1946,8 @@
       "low52": 98.01,
       "ma200": 208.49115,
       "change52w": 43.203604,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "DXCM": {
       "t": "DXCM",
@@ -2005,8 +2005,8 @@
       "low52": 56.72,
       "ma200": 76.0787,
       "change52w": 17.380989,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "FANG": {
       "t": "FANG",
@@ -2064,8 +2064,8 @@
       "low52": 139.41,
       "ma200": 191.8697,
       "change52w": 14.407921000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "DASH": {
       "t": "DASH",
@@ -2123,8 +2123,8 @@
       "low52": 143.3,
       "ma200": 180.06805,
       "change52w": -26.914728,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "EXC": {
       "t": "EXC",
@@ -2182,8 +2182,8 @@
       "low52": 39.73,
       "ma200": 45.4754,
       "change52w": -0.27554631,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "FAST": {
       "t": "FAST",
@@ -2241,16 +2241,16 @@
       "low52": 39.86,
       "ma200": 48.52015,
       "change52w": 24.934137,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "FER": {
       "t": "FER",
       "name": "Ferrovial",
       "price": 60.58,
       "marketCap": 43444473856.0,
-      "cash": 4122479575.2,
-      "debt": 11369893033.068645,
+      "cash": 4129087401.5999994,
+      "debt": 11388117569.534771,
       "cur": "USD",
       "prevClose": 60.05,
       "changePct": 0.8825978351373776,
@@ -2267,19 +2267,19 @@
       "revFwd": 6.45,
       "pegFwd": 0.47,
       "peTTM": 33.285713,
-      "psTTM": 4.130287342347321,
+      "psTTM": 4.123677595668243,
       "evEbitda": 33.69,
       "divYield": 2.74,
       "opMargin": 11.451,
       "roe": 11.615,
       "debtToEquity": 1.4409100000000001,
       "currentRatio": 1.198,
-      "fcfYield": 2.1847102358494337,
-      "revenue": 10518511245.106176,
-      "ebitda": 1651552376.3999999,
-      "netIncome": 631601425.6,
-      "ev": 55640868729.80726,
-      "fcf": 949135867.2429632,
+      "fcfYield": 2.1882120569523544,
+      "revenue": 10535371121.553408,
+      "ebitda": 1654199611.1999998,
+      "netIncome": 632613804.8,
+      "ev": 55730054181.088455,
+      "fcf": 950657214.9965055,
       "eps": 1.82,
       "pb": 6.794937,
       "evRevenue": 5.29,
@@ -2293,15 +2293,15 @@
       "shortFloat": 1.3099999,
       "heldInsiders": 35.467997000000004,
       "heldInstitutions": 51.461999999999996,
-      "targetMean": 66.89606,
+      "targetMean": 67.00328,
       "analystRating": null,
       "analystCount": 3.0,
       "high52": 74.79,
       "low52": 48.0,
       "ma200": 62.5918,
       "change52w": -6.642008000000001,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "FTNT": {
       "t": "FTNT",
@@ -2352,15 +2352,15 @@
       "shortFloat": 2.08,
       "heldInsiders": 17.329,
       "heldInstitutions": 71.982,
-      "targetMean": 152.76405,
+      "targetMean": 153.57486,
       "analystRating": 2.86364,
       "analystCount": 37.0,
       "high52": 197.13,
       "low52": 73.55,
       "ma200": 139.50725,
       "change52w": 132.22413,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "GEHC": {
       "t": "GEHC",
@@ -2418,8 +2418,8 @@
       "low52": 58.75,
       "ma200": 69.94105,
       "change52w": -7.171792000000001,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "GILD": {
       "t": "GILD",
@@ -2457,7 +2457,7 @@
       "netIncome": -3862000128.0,
       "ev": 212382416896.0,
       "fcf": 10676875264.0,
-      "eps": -3.13,
+      "eps": -3.17,
       "pb": 14.899124,
       "evRevenue": 6.854,
       "pegTTM": null,
@@ -2477,8 +2477,8 @@
       "low52": 116.88,
       "ma200": 144.06564,
       "change52w": 26.095366,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "HON": {
       "t": "HON",
@@ -2536,8 +2536,8 @@
       "low52": 196.98,
       "ma200": 227.31537,
       "change52w": 10.696697,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "HONA": {
       "t": "HONA",
@@ -2561,7 +2561,7 @@
       "epsFwd": null,
       "revFwd": 6.0100004,
       "pegFwd": null,
-      "peTTM": 48.54674,
+      "peTTM": 47.868713,
       "psTTM": 3.0139656,
       "evEbitda": 16.205,
       "divYield": 0.95,
@@ -2575,7 +2575,7 @@
       "netIncome": 2028000000.0,
       "ev": 69033746432.0,
       "fcf": null,
-      "eps": 3.53,
+      "eps": 3.58,
       "pb": -21.122889,
       "evRevenue": 3.83,
       "pegTTM": null,
@@ -2595,8 +2595,8 @@
       "low52": 147.4,
       "ma200": 178.15198,
       "change52w": -14.314996999999998,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "IDXX": {
       "t": "IDXX",
@@ -2654,8 +2654,8 @@
       "low52": 500.61,
       "ma200": 580.17084,
       "change52w": 1.2262821,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "INTC": {
       "t": "INTC",
@@ -2713,8 +2713,8 @@
       "low52": 34.95,
       "ma200": 88.56945,
       "change52w": 61.671710000000004,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "INTU": {
       "t": "INTU",
@@ -2738,7 +2738,7 @@
       "epsFwd": -5.4399999999999995,
       "revFwd": 7.960000000000001,
       "pegFwd": 0.85,
-      "peTTM": 15.808765,
+      "peTTM": 15.595734,
       "psTTM": 3.3390176,
       "evEbitda": 10.521,
       "divYield": 2.01,
@@ -2752,7 +2752,7 @@
       "netIncome": 4815000064.0,
       "ev": 75722809344.0,
       "fcf": 6919499776.0,
-      "eps": 17.57,
+      "eps": 17.81,
       "pb": 4.029712,
       "evRevenue": 3.455,
       "pegTTM": null,
@@ -2772,8 +2772,8 @@
       "low52": 252.84,
       "ma200": 334.77344,
       "change52w": -58.86317,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ISRG": {
       "t": "ISRG",
@@ -2797,7 +2797,7 @@
       "epsFwd": 26.06,
       "revFwd": 18.530001,
       "pegFwd": 4.05,
-      "peTTM": 50.482464,
+      "peTTM": 51.541973,
       "psTTM": 12.499592,
       "evEbitda": 31.496,
       "divYield": 0.0,
@@ -2811,7 +2811,7 @@
       "netIncome": 2957199872.0,
       "ev": 140809388032.0,
       "fcf": 3434800128.0,
-      "eps": 8.27,
+      "eps": 8.1,
       "pb": 9.051665,
       "evRevenue": 12.162,
       "pegTTM": null,
@@ -2831,8 +2831,8 @@
       "low52": 328.57,
       "ma200": 420.11676,
       "change52w": -27.997863000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "KDP": {
       "t": "KDP",
@@ -2890,8 +2890,8 @@
       "low52": 24.88,
       "ma200": 31.07865,
       "change52w": 17.988670000000003,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "KLAC": {
       "t": "KLAC",
@@ -2915,7 +2915,7 @@
       "epsFwd": 53.459999999999994,
       "revFwd": 39.049998,
       "pegFwd": 2.14,
-      "peTTM": 37.920597,
+      "peTTM": 38.396988,
       "psTTM": 13.726841,
       "evEbitda": 30.453,
       "divYield": 0.61,
@@ -2929,7 +2929,7 @@
       "netIncome": 5258318848.0,
       "ev": 200370176000.0,
       "fcf": 2816840192.0,
-      "eps": 4.03,
+      "eps": 3.98,
       "pb": 30.533468,
       "evRevenue": 13.813,
       "pegTTM": null,
@@ -2949,8 +2949,8 @@
       "low52": 121.409,
       "ma200": 181.39107,
       "change52w": 20.743322,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "LRCX": {
       "t": "LRCX",
@@ -3008,8 +3008,8 @@
       "low52": 170.76,
       "ma200": 279.413,
       "change52w": 12.507129,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "LIN": {
       "t": "LIN",
@@ -3067,8 +3067,8 @@
       "low52": 420.53,
       "ma200": 500.435,
       "change52w": 16.679657,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "LITE": {
       "t": "LITE",
@@ -3126,8 +3126,8 @@
       "low52": 317.44,
       "ma200": 809.79004,
       "change52w": 77.28275,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MAR": {
       "t": "MAR",
@@ -3151,7 +3151,7 @@
       "epsFwd": 20.799999,
       "revFwd": 6.9299996,
       "pegFwd": 0.83,
-      "peTTM": 41.203476,
+      "peTTM": 40.17647,
       "psTTM": 13.687712,
       "evEbitda": 24.492,
       "divYield": 0.73,
@@ -3165,7 +3165,7 @@
       "netIncome": 2652999936.0,
       "ev": 120991547392.0,
       "fcf": 2646874880.0,
-      "eps": 9.78,
+      "eps": 10.03,
       "pb": -20.481323,
       "evRevenue": 15.96,
       "pegTTM": null,
@@ -3185,8 +3185,8 @@
       "low52": 308.31,
       "ma200": 370.3673,
       "change52w": 28.436650000000004,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MRVL": {
       "t": "MRVL",
@@ -3210,7 +3210,7 @@
       "epsFwd": 52.949999999999996,
       "revFwd": 48.92,
       "pegFwd": 20.33,
-      "peTTM": 54.409935,
+      "peTTM": 109.5,
       "psTTM": 14.961104,
       "evEbitda": 49.217,
       "divYield": 0.14,
@@ -3224,8 +3224,8 @@
       "netIncome": 1431699968.0,
       "ev": 155234942976.0,
       "fcf": 1574537472.0,
-      "eps": 3.22,
-      "pb": 10.374845,
+      "eps": 1.6,
+      "pb": 8.068527,
       "evRevenue": 14.741,
       "pegTTM": null,
       "roa": 4.7340002,
@@ -3244,8 +3244,8 @@
       "low52": 70.69,
       "ma200": 195.35805,
       "change52w": 106.60377000000001,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MELI": {
       "t": "MELI",
@@ -3269,7 +3269,7 @@
       "epsFwd": -7.13,
       "revFwd": 44.72,
       "pegFwd": 0.44,
-      "peTTM": 38.750732,
+      "peTTM": 38.433773,
       "psTTM": 1.9169585,
       "evEbitda": 20.968,
       "divYield": 0.0,
@@ -3283,7 +3283,7 @@
       "netIncome": 1890000000.0,
       "ev": 82632990720.0,
       "fcf": -2572999936.0,
-      "eps": 37.59,
+      "eps": 37.9,
       "pb": 9.005725,
       "evRevenue": 2.145,
       "pegTTM": null,
@@ -3303,8 +3303,8 @@
       "low52": 1333.54,
       "ma200": 1725.3019,
       "change52w": -26.936023999999996,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "META": {
       "t": "META",
@@ -3362,8 +3362,8 @@
       "low52": 520.26,
       "ma200": 628.0636,
       "change52w": 7.7037096,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MCHP": {
       "t": "MCHP",
@@ -3387,7 +3387,7 @@
       "epsFwd": 122.0,
       "revFwd": 35.830003,
       "pegFwd": 16.2,
-      "peTTM": 48.50376,
+      "peTTM": 46.74638,
       "psTTM": 6.265458,
       "evEbitda": 21.543,
       "divYield": 2.86,
@@ -3401,7 +3401,7 @@
       "netIncome": 726899968.0,
       "ev": 40205664256.0,
       "fcf": 1538937472.0,
-      "eps": 1.33,
+      "eps": 1.38,
       "pb": 5.2868385,
       "evRevenue": 7.175,
       "pegTTM": null,
@@ -3421,15 +3421,15 @@
       "low52": 53.42,
       "ma200": 77.29815,
       "change52w": -2.6117146,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MU": {
       "t": "MU",
       "name": "Micron Technology",
       "price": 806.37,
       "marketCap": 911726346240.0,
-      "cash": 71404003328.0,
+      "cash": 74913996800.0,
       "debt": 4744000000.0,
       "cur": "USD",
       "prevClose": 859.81,
@@ -3448,25 +3448,25 @@
       "pegFwd": 0.1,
       "peTTM": 7.755795,
       "psTTM": 4.9778132,
-      "evEbitda": 5.44,
+      "evEbitda": 5.4,
       "divYield": 0.07,
       "opMargin": 79.69500000000001,
       "roe": 104.47599999999998,
       "debtToEquity": 0.02576,
       "currentRatio": 4.108,
-      "fcfYield": 4.806088285230422,
+      "fcfYield": 5.191072406669426,
       "revenue": 183157997568.0,
       "ebitda": 155852996608.0,
       "netIncome": 126939996160.0,
-      "ev": 847763603456.0,
-      "fcf": 43818373120.0,
+      "ev": 841556361216.0,
+      "fcf": 47328374784.0,
       "eps": 103.97,
-      "pb": 4.964385,
-      "evRevenue": 4.629,
+      "pb": 4.9687595,
+      "evRevenue": 4.595,
       "pegTTM": null,
       "roa": 51.94499999999999,
       "ebitdaMargin": 85.092,
-      "quickRatio": 3.621,
+      "quickRatio": 3.731,
       "payoutRatio": 0.50999997,
       "divYield5yAvg": 0.22,
       "beta": 2.46,
@@ -3474,14 +3474,14 @@
       "heldInsiders": 0.26800002,
       "heldInstitutions": 79.934996,
       "targetMean": 1298.6888,
-      "analystRating": 1.4375,
+      "analystRating": 1.45833,
       "analystCount": 45.0,
       "high52": 1255.0,
       "low52": 268.29,
       "ma200": 802.41986,
       "change52w": 191.53984,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MSFT": {
       "t": "MSFT",
@@ -3539,8 +3539,8 @@
       "low52": 349.2,
       "ma200": 449.39294,
       "change52w": -6.757814,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MSTR": {
       "t": "MSTR",
@@ -3591,15 +3591,15 @@
       "shortFloat": 7.5,
       "heldInsiders": 0.208,
       "heldInstitutions": 62.625,
-      "targetMean": 208.6,
+      "targetMean": 204.66667,
       "analystRating": 1.25,
       "analystCount": 15.0,
       "high52": 197.0,
       "low52": 51.65,
       "ma200": 125.81955,
       "change52w": -64.003164,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MRNA": {
       "t": "MRNA",
@@ -3657,8 +3657,8 @@
       "low52": 29.06,
       "ma200": 118.42663,
       "change52w": 589.8567,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MDLZ": {
       "t": "MDLZ",
@@ -3716,8 +3716,8 @@
       "low52": 51.2,
       "ma200": 61.52065,
       "change52w": 16.203272,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MPWR": {
       "t": "MPWR",
@@ -3741,7 +3741,7 @@
       "epsFwd": 64.53999999999999,
       "revFwd": 55.66,
       "pegFwd": 2.59,
-      "peTTM": 84.302086,
+      "peTTM": 84.813576,
       "psTTM": 20.059189,
       "evEbitda": 63.292,
       "divYield": 0.52,
@@ -3755,7 +3755,7 @@
       "netIncome": 893246976.0,
       "ev": 73919225856.0,
       "fcf": 506380128.0,
-      "eps": 18.24,
+      "eps": 18.13,
       "pb": 20.093958,
       "evRevenue": 19.773,
       "pegTTM": null,
@@ -3775,8 +3775,8 @@
       "low52": 906.33,
       "ma200": 1348.1593,
       "change52w": 62.688849999999995,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "MNST": {
       "t": "MNST",
@@ -3800,7 +3800,7 @@
       "epsFwd": 17.39,
       "revFwd": 18.85,
       "pegFwd": 4.43,
-      "peTTM": 39.90991,
+      "peTTM": 40.272724,
       "psTTM": 9.04736,
       "evEbitda": 27.899,
       "divYield": 0.0,
@@ -3814,7 +3814,7 @@
       "netIncome": 2171642112.0,
       "ev": 83103588352.0,
       "fcf": 1450303616.0,
-      "eps": 1.11,
+      "eps": 1.1,
       "pb": 8.812413,
       "evRevenue": 8.67,
       "pegTTM": null,
@@ -3834,8 +3834,8 @@
       "low52": 35.43,
       "ma200": 43.71225,
       "change52w": 14.087045000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "NBIS": {
       "t": "NBIS",
@@ -3873,7 +3873,7 @@
       "netIncome": 122900000.0,
       "ev": 39769448448.0,
       "fcf": -20390912000.0,
-      "eps": -0.26,
+      "eps": -0.28,
       "pb": 2.5286398,
       "evRevenue": 18.161,
       "pegTTM": null,
@@ -3893,8 +3893,8 @@
       "low52": 73.52,
       "ma200": 179.65504,
       "change52w": 13.879657000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "NFLX": {
       "t": "NFLX",
@@ -3952,8 +3952,8 @@
       "low52": 56.56,
       "ma200": 77.63205,
       "change52w": -34.00193,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "NVDA": {
       "t": "NVDA",
@@ -4011,8 +4011,8 @@
       "low52": 118.25,
       "ma200": 198.92986,
       "change52w": -23.120475,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "NXPI": {
       "t": "NXPI",
@@ -4036,7 +4036,7 @@
       "epsFwd": 28.689999999999998,
       "revFwd": 16.75,
       "pegFwd": 1.22,
-      "peTTM": 21.52557,
+      "peTTM": 21.42443,
       "psTTM": 4.997766,
       "evEbitda": 14.177,
       "divYield": 1.49,
@@ -4050,7 +4050,7 @@
       "netIncome": 3228000000.0,
       "ev": 76371173376.0,
       "fcf": 4086625024.0,
-      "eps": 12.71,
+      "eps": 12.77,
       "pb": 5.7047834,
       "evRevenue": 5.535,
       "pegTTM": null,
@@ -4070,8 +4070,8 @@
       "low52": 184.68,
       "ma200": 250.97646,
       "change52w": 19.502926000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ORLY": {
       "t": "ORLY",
@@ -4095,7 +4095,7 @@
       "epsFwd": 11.74,
       "revFwd": 8.32,
       "pegFwd": 2.4,
-      "peTTM": 26.450922,
+      "peTTM": 26.696596,
       "psTTM": 3.6423054,
       "evEbitda": 18.589,
       "divYield": 0.0,
@@ -4109,7 +4109,7 @@
       "netIncome": 2710098944.0,
       "ev": 79262646272.0,
       "fcf": 1583734400.0,
-      "eps": 3.26,
+      "eps": 3.23,
       "pb": -33.152634,
       "evRevenue": 4.174,
       "pegTTM": null,
@@ -4129,8 +4129,8 @@
       "low52": 82.59,
       "ma200": 89.82725,
       "change52w": -6.0163498,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ODFL": {
       "t": "ODFL",
@@ -4188,8 +4188,8 @@
       "low52": 156.0,
       "ma200": 198.72375,
       "change52w": 6.0514808,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PCAR": {
       "t": "PCAR",
@@ -4240,15 +4240,15 @@
       "shortFloat": 2.9499999999999997,
       "heldInsiders": 1.8229999000000001,
       "heldInstitutions": 74.685997,
-      "targetMean": 125.97625,
+      "targetMean": 125.91375,
       "analystRating": 2.0,
       "analystCount": 16.0,
       "high52": 139.24,
       "low52": 100.07,
       "ma200": 117.0019,
       "change52w": -8.155304,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PLTR": {
       "t": "PLTR",
@@ -4272,7 +4272,7 @@
       "epsFwd": 127.59,
       "revFwd": 91.08999399999999,
       "pegFwd": 1.32,
-      "peTTM": 134.38158,
+      "peTTM": 137.08725,
       "psTTM": 67.52832,
       "evEbitda": 143.637,
       "divYield": 0.0,
@@ -4286,7 +4286,7 @@
       "netIncome": 3669104896.0,
       "ev": 481944797184.0,
       "fcf": 2652487680.0,
-      "eps": 1.52,
+      "eps": 1.49,
       "pb": 43.823215,
       "evRevenue": 66.126,
       "pegTTM": null,
@@ -4306,8 +4306,8 @@
       "low52": 106.37,
       "ma200": 157.85612,
       "change52w": 5.2995205,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PANW": {
       "t": "PANW",
@@ -4358,15 +4358,15 @@
       "shortFloat": 2.9000001,
       "heldInsiders": 0.63899998,
       "heldInstitutions": 84.349996,
-      "targetMean": 433.59204,
+      "targetMean": 434.14758,
       "analystRating": 1.64912,
       "analystCount": 54.0,
       "high52": 503.5,
       "low52": 139.57,
       "ma200": 307.10986,
       "change52w": 157.24313,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PAYX": {
       "t": "PAYX",
@@ -4424,8 +4424,8 @@
       "low52": 85.45,
       "ma200": 106.08335,
       "change52w": -4.4133008,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PYPL": {
       "t": "PYPL",
@@ -4483,8 +4483,8 @@
       "low52": 38.46,
       "ma200": 51.67035,
       "change52w": -7.500833,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PDD": {
       "t": "PDD",
@@ -4542,8 +4542,8 @@
       "low52": 71.94,
       "ma200": 87.73675,
       "change52w": -21.803236000000002,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "PEP": {
       "t": "PEP",
@@ -4601,8 +4601,8 @@
       "low52": 123.47,
       "ma200": 142.6668,
       "change52w": -5.222714,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "QCOM": {
       "t": "QCOM",
@@ -4660,8 +4660,8 @@
       "low52": 121.99,
       "ma200": 172.57996,
       "change52w": -3.0823112,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "REGN": {
       "t": "REGN",
@@ -4719,8 +4719,8 @@
       "low52": 591.52,
       "ma200": 773.2882,
       "change52w": 32.146895,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "RKLB": {
       "t": "RKLB",
@@ -4778,8 +4778,8 @@
       "low52": 42.12,
       "ma200": 76.20155,
       "change52w": -22.720826,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ROP": {
       "t": "ROP",
@@ -4837,8 +4837,8 @@
       "low52": 305.96,
       "ma200": 384.16916,
       "change52w": 1.3667226,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "ROST": {
       "t": "ROST",
@@ -4862,7 +4862,7 @@
       "epsFwd": 33.67,
       "revFwd": 13.200000000000001,
       "pegFwd": 1.67,
-      "peTTM": 23.44588,
+      "peTTM": 23.200232,
       "psTTM": 2.5184982,
       "evEbitda": 16.933,
       "divYield": 0.9,
@@ -4876,7 +4876,7 @@
       "netIncome": 2753448960.0,
       "ev": 64120811520.0,
       "fcf": 1725096448.0,
-      "eps": 8.5,
+      "eps": 8.59,
       "pb": 9.165709,
       "evRevenue": 2.548,
       "pegTTM": null,
@@ -4896,8 +4896,8 @@
       "low52": 178.88,
       "ma200": 225.96214,
       "change52w": 10.299980999999999,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "SNDK": {
       "t": "SNDK",
@@ -4921,7 +4921,7 @@
       "epsFwd": 219.07000000000002,
       "revFwd": 142.49,
       "pegFwd": 0.014907254758752908,
-      "peTTM": 5.902813,
+      "peTTM": 6.175251,
       "psTTM": 3.627394,
       "evEbitda": 4.718,
       "divYield": 0.0,
@@ -4935,7 +4935,7 @@
       "netIncome": 19421999104.0,
       "ev": 100084236288.0,
       "fcf": 11241124864.0,
-      "eps": 15.64,
+      "eps": 14.95,
       "pb": 5.8649387,
       "evRevenue": 3.455,
       "pegTTM": null,
@@ -4955,8 +4955,8 @@
       "low52": 28.325,
       "ma200": 161.94693,
       "change52w": 206.39286,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "STX": {
       "t": "STX",
@@ -5014,8 +5014,8 @@
       "low52": 274.27,
       "ma200": 715.8331,
       "change52w": 116.92416999999999,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "SHOP": {
       "t": "SHOP",
@@ -5073,8 +5073,8 @@
       "low52": 94.0,
       "ma200": 133.28516,
       "change52w": -2.333945,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "SPCX": {
       "t": "SPCX",
@@ -5132,8 +5132,8 @@
       "low52": 104.83,
       "ma200": 143.83675,
       "change52w": -4.318112,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "SBUX": {
       "t": "SBUX",
@@ -5191,8 +5191,8 @@
       "low52": 83.02,
       "ma200": 101.6788,
       "change52w": 21.712887,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "SNPS": {
       "t": "SNPS",
@@ -5209,7 +5209,7 @@
       "earnTime": "amc",
       "earnEst": true,
       "revTTM": 15.9,
-      "epsTTM": -65.0,
+      "epsTTM": -64.9,
       "grossMargin": 83.378,
       "netMargin": 8.0819994,
       "peFwd": 25.05202,
@@ -5218,7 +5218,7 @@
       "pegFwd": 34.44,
       "peTTM": 115.31895,
       "psTTM": 9.362232,
-      "evEbitda": 30.554,
+      "evEbitda": 40.096,
       "divYield": 0.0,
       "opMargin": 14.455000000000002,
       "roe": 2.6780000000000004,
@@ -5226,17 +5226,17 @@
       "currentRatio": 1.283,
       "fcfYield": 3.7924546318615984,
       "revenue": 9773958144.0,
-      "ebitda": 3235037952.0,
+      "ebitda": 2462311936.0,
       "netIncome": 789894976.0,
-      "ev": 98841968640.0,
+      "ev": 98728370176.0,
       "fcf": 3470326016.0,
       "eps": 4.17,
       "pb": 2.9930787,
-      "evRevenue": 10.113,
+      "evRevenue": 10.101,
       "pegTTM": null,
       "roa": 1.8339999,
-      "ebitdaMargin": 33.099000000000004,
-      "quickRatio": 0.967,
+      "ebitdaMargin": 25.192999999999998,
+      "quickRatio": 1.106,
       "payoutRatio": 0.0,
       "divYield5yAvg": null,
       "beta": 1.201,
@@ -5250,8 +5250,8 @@
       "low52": 362.55,
       "ma200": 441.07196,
       "change52w": -0.07480383,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "TMUS": {
       "t": "TMUS",
@@ -5275,7 +5275,7 @@
       "epsFwd": 15.32,
       "revFwd": 7.369999600000001,
       "pegFwd": 0.48,
-      "peTTM": 15.907426,
+      "peTTM": 16.252218,
       "psTTM": 1.8625566,
       "evEbitda": 8.147,
       "divYield": 2.99,
@@ -5289,7 +5289,7 @@
       "netIncome": 11301000192.0,
       "ev": 288105594880.0,
       "fcf": 16360999936.0,
-      "eps": 10.37,
+      "eps": 10.15,
       "pb": 3.1137455,
       "evRevenue": 3.071,
       "pegTTM": null,
@@ -5309,8 +5309,8 @@
       "low52": 143.75,
       "ma200": 180.35526,
       "change52w": -15.733552000000001,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "TTWO": {
       "t": "TTWO",
@@ -5368,8 +5368,8 @@
       "low52": 183.86,
       "ma200": 220.3691,
       "change52w": -15.516131999999999,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "TER": {
       "t": "TER",
@@ -5427,8 +5427,8 @@
       "low52": 190.91,
       "ma200": 341.20206,
       "change52w": 24.470139,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "TSLA": {
       "t": "TSLA",
@@ -5452,7 +5452,7 @@
       "epsFwd": 3.9600000000000004,
       "revFwd": 13.04,
       "pegFwd": 37.07,
-      "peTTM": 437.03333,
+      "peTTM": 414.03156,
       "psTTM": 15.011474,
       "evEbitda": 149.231,
       "divYield": 0.0,
@@ -5466,7 +5466,7 @@
       "netIncome": 3220000000.0,
       "ev": 1526336323584.0,
       "fcf": 5210999808.0,
-      "eps": 0.9,
+      "eps": 0.95,
       "pb": 17.413229,
       "evRevenue": 14.737,
       "pegTTM": null,
@@ -5486,8 +5486,8 @@
       "low52": 297.38,
       "ma200": 379.0738,
       "change52w": -19.519979000000003,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "TXN": {
       "t": "TXN",
@@ -5545,8 +5545,8 @@
       "low52": 173.44,
       "ma200": 272.36975,
       "change52w": 67.71054,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "TRI": {
       "t": "TRI",
@@ -5604,8 +5604,8 @@
       "low52": 76.28,
       "ma200": 97.5274,
       "change52w": -24.6391,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "VRTX": {
       "t": "VRTX",
@@ -5663,8 +5663,8 @@
       "low52": 412.27,
       "ma200": 490.3787,
       "change52w": 14.044881,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "WMT": {
       "t": "WMT",
@@ -5688,7 +5688,7 @@
       "epsFwd": 9.46,
       "revFwd": 6.760000400000001,
       "pegFwd": 2.05,
-      "peTTM": 46.30418,
+      "peTTM": 44.123188,
       "psTTM": 1.2940667,
       "evEbitda": 22.678,
       "divYield": 0.82,
@@ -5702,8 +5702,8 @@
       "netIncome": 20878000128.0,
       "ev": 1039951265792.0,
       "fcf": 4599124992.0,
-      "eps": 2.63,
-      "pb": 9.626117,
+      "eps": 2.76,
+      "pb": 9.845581,
       "evRevenue": 1.396,
       "pegTTM": null,
       "roa": 6.321000000000001,
@@ -5722,8 +5722,8 @@
       "low52": 102.15,
       "ma200": 118.85005,
       "change52w": 8.152747,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "WDC": {
       "t": "WDC",
@@ -5781,8 +5781,8 @@
       "low52": 171.26,
       "ma200": 425.992,
       "change52w": 106.55127,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "WDAY": {
       "t": "WDAY",
@@ -5806,7 +5806,7 @@
       "epsFwd": 20.879998999999998,
       "revFwd": 11.560000500000001,
       "pegFwd": 0.28,
-      "peTTM": 33.677616,
+      "peTTM": 33.200405,
       "psTTM": 3.7428691,
       "evEbitda": 23.194,
       "divYield": 0.0,
@@ -5820,7 +5820,7 @@
       "netIncome": 1236000000.0,
       "ev": 39592378368.0,
       "fcf": 3195375104.0,
-      "eps": 4.87,
+      "eps": 4.94,
       "pb": 6.24681,
       "evRevenue": 3.796,
       "pegTTM": null,
@@ -5840,8 +5840,8 @@
       "low52": 110.36,
       "ma200": 159.08345,
       "change52w": -24.762607,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     },
     "XEL": {
       "t": "XEL",
@@ -5899,8 +5899,8 @@
       "low52": 68.72,
       "ma200": 78.43815,
       "change52w": 5.5653334,
-      "priceUpdated": "2026-12-20T01:59:34.064797Z",
-      "fundamentalsUpdated": "2026-12-20T01:59:34.064797Z"
+      "priceUpdated": "2026-12-21T00:29:35.339953Z",
+      "fundamentalsUpdated": "2026-12-21T00:29:35.339953Z"
     }
   }
 }
