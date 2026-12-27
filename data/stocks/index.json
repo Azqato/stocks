@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:59:33.425950Z",
+  "updated": "2026-12-27T02:40:10.694022Z",
   "partSize": 500,
   "parts": [
     {
@@ -39,7 +39,8 @@
     "nasdaq100": {
       "list": "data/nasdaq100.json",
       "parts": [
-        1
+        1,
+        2
       ],
       "count": 100
     },

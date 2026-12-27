@@ -52,10 +52,6 @@
     "n": "Albemarle"
   },
   {
-    "t": "ARE",
-    "n": "Alexandria Real Estate Equities"
-  },
-  {
     "t": "ALGN",
     "n": "Align Technology"
   },
@@ -382,6 +378,10 @@
   {
     "t": "CHTR",
     "n": "Charter Communications"
+  },
+  {
+    "t": "LNG",
+    "n": "CHENIERE ENERGY"
   },
   {
     "t": "CVX",
@@ -1276,10 +1276,6 @@
     "n": "Morgan Stanley"
   },
   {
-    "t": "MOS",
-    "n": "Mosaic Company (The)"
-  },
-  {
     "t": "MSI",
     "n": "Motorola Solutions"
   },
@@ -1566,6 +1562,10 @@
   {
     "t": "ROK",
     "n": "Rockwell Automation"
+  },
+  {
+    "t": "ROIV",
+    "n": "ROIVANT SCIENCES"
   },
   {
     "t": "ROL",

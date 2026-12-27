@@ -12,10 +12,6 @@
     "n": "Airbnb"
   },
   {
-    "t": "ALNY",
-    "n": "Alnylam Pharmaceuticals"
-  },
-  {
     "t": "GOOGL",
     "n": "Alphabet (Class A)"
   },
@@ -34,6 +30,10 @@
   {
     "t": "ADI",
     "n": "Analog Devices"
+  },
+  {
+    "t": "ANT",
+    "n": "Anthropic, PBC"
   },
   {
     "t": "AAPL",
@@ -112,10 +112,6 @@
     "n": "Copart"
   },
   {
-    "t": "CRWV",
-    "n": "CoreWeave"
-  },
-  {
     "t": "COST",
     "n": "Costco"
   },
@@ -130,10 +126,6 @@
   {
     "t": "DDOG",
     "n": "Datadog"
-  },
-  {
-    "t": "DXCM",
-    "n": "Dexcom"
   },
   {
     "t": "FANG",
@@ -164,8 +156,16 @@
     "n": "GE HealthCare"
   },
   {
+    "t": "GM",
+    "n": "General Motors"
+  },
+  {
     "t": "GILD",
     "n": "Gilead Sciences"
+  },
+  {
+    "t": "HLT",
+    "n": "Hilton Worldwide Holdings"
   },
   {
     "t": "HON",
@@ -196,6 +196,10 @@
     "n": "Keurig Dr Pepper"
   },
   {
+    "t": "KMB",
+    "n": "Kimberly-Clark"
+  },
+  {
     "t": "KLAC",
     "n": "KLA"
   },
@@ -220,16 +224,16 @@
     "n": "Marvell"
   },
   {
+    "t": "MDLN",
+    "n": "Medline"
+  },
+  {
     "t": "MELI",
     "n": "MercadoLibre"
   },
   {
     "t": "META",
     "n": "Meta Platforms"
-  },
-  {
-    "t": "MCHP",
-    "n": "Microchip Technology"
   },
   {
     "t": "MU",
@@ -278,10 +282,6 @@
   {
     "t": "ORLY",
     "n": "O'Reilly Automotive"
-  },
-  {
-    "t": "ODFL",
-    "n": "Old Dominion Freight"
   },
   {
     "t": "PCAR",
