@@ -1,226 +1,226 @@
 {
-  "updated": "2026-12-29T20:58:36.431374Z",
+  "updated": "2026-12-29T22:41:00.895924Z",
   "source": "yahoo+fred",
   "quotes": {
     "DIA": {
       "name": "Dow Jones",
       "category": "Indices",
-      "price": 503.875,
+      "price": 503.8,
       "prevClose": 504.08,
       "low52": 450.44,
       "high52": 546.75,
-      "rsi10": 57.823930215824056,
-      "change": -0.20499999999998408,
-      "changePct": -0.04066814791302553
+      "rsi10": 57.704937387055146,
+      "change": -0.2799999999999727,
+      "changePct": -0.055546738612910485
     },
     "SPY": {
       "name": "S&P 500",
       "category": "Indices",
-      "price": 736.23,
+      "price": 736.27,
       "prevClose": 738.58,
       "low52": 629.28,
       "high52": 781.62,
-      "rsi10": 58.890366324444045,
-      "change": -2.3500000000000227,
-      "changePct": -0.318178125592361
+      "rsi10": 58.936347206065506,
+      "change": -2.310000000000059,
+      "changePct": -0.3127623277099367
     },
     "QQQ": {
       "name": "Nasdaq 100",
       "category": "Indices",
-      "price": 674.66,
+      "price": 674.72,
       "prevClose": 678.67,
       "low52": 555.6,
       "high52": 762.86,
-      "rsi10": 56.92945315337063,
-      "change": -4.009999999999991,
-      "changePct": -0.5908615380081583
+      "rsi10": 56.96860998086713,
+      "change": -3.949999999999932,
+      "changePct": -0.5820207169905722
     },
     "IWM": {
       "name": "Russell 2000",
       "category": "Indices",
-      "price": 266.64,
+      "price": 266.58,
       "prevClose": 267.21,
       "low52": 238.69,
       "high52": 305.18,
-      "rsi10": 49.431416260366746,
-      "change": -0.5699999999999932,
-      "changePct": -0.2133153699337531
+      "rsi10": 49.29262282848867,
+      "change": -0.6299999999999955,
+      "changePct": -0.23576961940047214
     },
     "VIX": {
       "name": "Volatility",
       "category": "Indices",
-      "price": 15.53,
+      "price": 15.55,
       "prevClose": 15.43,
       "low52": 13.8,
       "high52": 40.03,
-      "rsi10": 36.48026416784984,
-      "change": 0.09999999999999964,
-      "changePct": 0.6480881399870464
+      "rsi10": 36.56137248991914,
+      "change": 0.120000000000001,
+      "changePct": 0.7777057679844601
     },
     "VT": {
       "name": "Total World",
       "category": "Broad Market",
-      "price": 150.055,
+      "price": 150.06,
       "prevClose": 150.49,
       "low52": 133.65,
       "high52": 162.71,
-      "rsi10": 54.291927539215216,
-      "change": -0.4350000000000023,
-      "changePct": -0.2890557512127079
+      "rsi10": 54.314919197227425,
+      "change": -0.4300000000000068,
+      "changePct": -0.28573327131371506
     },
     "VTI": {
       "name": "US Market",
       "category": "Broad Market",
-      "price": 362.78,
+      "price": 362.76,
       "prevClose": 363.99,
       "low52": 310.4,
       "high52": 385.12,
-      "rsi10": 58.48239267243981,
-      "change": -1.2100000000000364,
-      "changePct": -0.3324267150196514
+      "rsi10": 58.44641993548138,
+      "change": -1.2300000000000182,
+      "changePct": -0.33792137146625434
     },
     "VXUS": {
       "name": "International Market",
       "category": "Broad Market",
-      "price": 77.965,
+      "price": 77.97,
       "prevClose": 78.11,
       "low52": 74.3,
       "high52": 88.62,
-      "rsi10": 52.299366606974075,
-      "change": -0.14499999999999602,
-      "changePct": -0.1856356420432692
+      "rsi10": 52.34495279216788,
+      "change": -0.14000000000000057,
+      "changePct": -0.17923441300730092
     },
     "BND": {
       "name": "US Total Bond",
       "category": "Broad Market",
-      "price": 70.645,
+      "price": 70.66,
       "prevClose": 70.73,
       "low52": 69.65,
       "high52": 75.23,
-      "rsi10": 37.79105621682152,
-      "change": -0.08500000000000796,
-      "changePct": -0.12017531457656494
+      "rsi10": 38.29837027656717,
+      "change": -0.07000000000000739,
+      "changePct": -0.09896790612188289
     },
     "BNDX": {
       "name": "International Bonds",
       "category": "Broad Market",
-      "price": 46.8801,
+      "price": 46.885,
       "prevClose": 46.96,
       "low52": 46.63,
       "high52": 49.23,
-      "rsi10": 29.524825531588306,
-      "change": -0.07990000000000208,
-      "changePct": -0.17014480408859
+      "rsi10": 29.656698456020706,
+      "change": -0.07500000000000284,
+      "changePct": -0.15971039182283153
     },
     "TLT": {
       "name": "20+ Year Treasuries",
       "category": "Bond Funds",
-      "price": 79.415,
+      "price": 79.45,
       "prevClose": 79.67,
       "low52": 76.43,
       "high52": 90.86,
-      "rsi10": 35.51683904021131,
-      "change": -0.25499999999999545,
-      "changePct": -0.3200702899460173
+      "rsi10": 35.920228879830134,
+      "change": -0.21999999999999886,
+      "changePct": -0.2761390736789271
     },
     "VGLT": {
       "name": "Long-Term Treasuries",
       "category": "Bond Funds",
-      "price": 51.1218,
+      "price": 51.15,
       "prevClose": 51.28,
       "low52": 49.3,
       "high52": 57.9,
-      "rsi10": 34.63786158067545,
-      "change": -0.15820000000000078,
-      "changePct": -0.3085023400936082
+      "rsi10": 35.148242185224305,
+      "change": -0.13000000000000256,
+      "changePct": -0.2535101404056217
     },
     "VGIT": {
       "name": "Intermediate Treasuries",
       "category": "Bond Funds",
-      "price": 57.085712,
+      "price": 57.09,
       "prevClose": 57.16,
       "low52": 56.35,
       "high52": 60.76,
-      "rsi10": 39.94196148096797,
-      "change": -0.07428799999999569,
-      "changePct": -0.1299650104968464
+      "rsi10": 39.94196152532319,
+      "change": -0.06999999999999318,
+      "changePct": -0.12246326102167693
     },
     "VGSH": {
       "name": "Short-Term Treasuries",
       "category": "Bond Funds",
-      "price": 57.51,
+      "price": 57.5,
       "prevClose": 57.49,
       "low52": 57.38,
       "high52": 59.01,
-      "rsi10": 45.28968720097227,
-      "change": 0.01999999999999602,
-      "changePct": 0.03478865889718907
+      "rsi10": 43.873586694107814,
+      "change": 0.00999999999999801,
+      "changePct": 0.01739432944860564
     },
     "VTEB": {
       "name": "Muni Bonds",
       "category": "Bond Funds",
-      "price": 47.87,
+      "price": 47.89,
       "prevClose": 47.71,
       "low52": 46.87,
       "high52": 51.18,
-      "rsi10": 46.20419795689142,
-      "change": 0.1599999999999966,
-      "changePct": 0.3353594634248447
+      "rsi10": 47.0961868450346,
+      "change": 0.17999999999999972,
+      "changePct": 0.3772793963529697
     },
     "TOPT": {
       "name": "Top 20 Mega-Cap",
       "category": "Market Cap",
-      "price": 32.17,
+      "price": 32.18,
       "prevClose": 32.37,
       "low52": 27.54,
       "high52": 35.845,
-      "rsi10": 55.718248037728074,
-      "change": -0.19999999999999574,
-      "changePct": -0.6178560395427746
+      "rsi10": 55.87187457126895,
+      "change": -0.18999999999999773,
+      "changePct": -0.5869632375656408
     },
     "RSP": {
       "name": "S&P 500 Equal Weight",
       "category": "Market Cap",
-      "price": 217.43,
+      "price": 217.38,
       "prevClose": 217.72,
       "low52": 187.36,
       "high52": 224.2,
-      "rsi10": 59.64372441547327,
-      "change": -0.28999999999999204,
-      "changePct": -0.13319860371118208
+      "rsi10": 59.43418122881219,
+      "change": -0.3400000000000034,
+      "changePct": -0.15616388021312266
     },
     "IJR": {
       "name": "Small-Cap",
       "category": "Market Cap",
-      "price": 133.805,
+      "price": 133.75,
       "prevClose": 134.04,
       "low52": 119.78,
       "high52": 150.69,
-      "rsi10": 49.882216441480715,
-      "change": -0.23499999999998522,
-      "changePct": -0.17532079976125825
+      "rsi10": 49.61691900461151,
+      "change": -0.28999999999999204,
+      "changePct": -0.21635332736495982
     },
     "VBR": {
       "name": "Small-Cap Value",
       "category": "Market Cap",
-      "price": 236.12,
+      "price": 235.97,
       "prevClose": 236.56,
       "low52": 210.9,
       "high52": 251.85,
-      "rsi10": 53.329788337546766,
-      "change": -0.4399999999999977,
-      "changePct": -0.1859993236388191
+      "rsi10": 52.83103152811638,
+      "change": -0.5900000000000034,
+      "changePct": -0.24940818397024556
     },
     "IJH": {
       "name": "Mid-Cap",
       "category": "Market Cap",
-      "price": 71.555,
+      "price": 71.56,
       "prevClose": 71.93,
       "low52": 65.37,
       "high52": 78.71,
-      "rsi10": 51.81123376674731,
-      "change": -0.375,
-      "changePct": -0.5213401918531924
+      "rsi10": 51.85960787844485,
+      "change": -0.37000000000000455,
+      "changePct": -0.5143889892951559
     },
     "VUG": {
       "name": "Growth",
@@ -229,174 +229,174 @@
       "prevClose": 83.28,
       "low52": 69.63333,
       "high52": 93.0,
-      "rsi10": 57.57277024168721,
+      "rsi10": 57.57277025026442,
       "change": -0.46000000000000796,
       "changePct": -0.5523535062440077
     },
     "VTV": {
       "name": "Value",
       "category": "Factors",
-      "price": 223.09,
+      "price": 223.08,
       "prevClose": 223.16,
       "low52": 190.47,
       "high52": 231.99,
-      "rsi10": 60.37969794505589,
-      "change": -0.06999999999999318,
-      "changePct": -0.0313676286072706
+      "rsi10": 60.33758744162596,
+      "change": -0.07999999999998408,
+      "changePct": -0.0358487184083045
     },
     "VIG": {
       "name": "Dividend",
       "category": "Factors",
-      "price": 245.29,
+      "price": 245.28,
       "prevClose": 245.36,
       "low52": 210.01,
       "high52": 253.75,
-      "rsi10": 62.28192348328328,
-      "change": -0.0700000000000216,
-      "changePct": -0.02852950766222273
+      "rsi10": 62.24177067281645,
+      "change": -0.0800000000000125,
+      "changePct": -0.03260515161396249
     },
     "SPMO": {
       "name": "Momentum",
       "category": "Factors",
-      "price": 128.12,
+      "price": 128.15,
       "prevClose": 128.93,
       "low52": 107.24,
       "high52": 162.3,
-      "rsi10": 53.089784123655214,
-      "change": -0.8100000000000023,
-      "changePct": -0.6282478864500174
+      "rsi10": 53.18989523745057,
+      "change": -0.7800000000000011,
+      "changePct": -0.604979446211118
     },
     "SPHB": {
       "name": "High Beta",
       "category": "Factors",
-      "price": 134.6799,
+      "price": 134.68,
       "prevClose": 135.85,
       "low52": 110.59,
       "high52": 157.59,
-      "rsi10": 54.517869767184884,
-      "change": -1.1700999999999908,
-      "changePct": -0.8613176297386782
+      "rsi10": 54.51807250337365,
+      "change": -1.1699999999999875,
+      "changePct": -0.8612440191387516
     },
     "SPLV": {
       "name": "Low Volatility",
       "category": "Factors",
-      "price": 76.275,
+      "price": 76.26,
       "prevClose": 76.3,
       "low52": 69.92,
       "high52": 79.45,
-      "rsi10": 57.74343053255438,
-      "change": -0.024999999999991473,
-      "changePct": -0.032765399737866296
+      "rsi10": 57.54328693027349,
+      "change": -0.03999999999999204,
+      "changePct": -0.052424639580594956
     },
     "XLK": {
       "name": "Technology",
       "category": "Industries",
-      "price": 166.32,
+      "price": 166.3,
       "prevClose": 167.34,
       "low52": 126.68,
       "high52": 203.25,
-      "rsi10": 55.3764622429735,
-      "change": -1.0200000000000102,
-      "changePct": -0.609537468626753
+      "rsi10": 55.27444703886225,
+      "change": -1.039999999999992,
+      "changePct": -0.6214891836978542
     },
     "SMH": {
       "name": "Semiconductors",
       "category": "Industries",
-      "price": 444.17,
+      "price": 444.03,
       "prevClose": 451.7104,
       "low52": 359.86,
       "high52": 671.83,
-      "rsi10": 48.65579521346907,
-      "change": -7.540399999999977,
-      "changePct": -1.6692996220587286
+      "rsi10": 48.60017636794431,
+      "change": -7.68040000000002,
+      "changePct": -1.700292931046088
     },
     "XLE": {
       "name": "Energy",
       "category": "Industries",
-      "price": 63.125,
+      "price": 63.11,
       "prevClose": 62.3,
       "low52": 44.49,
       "high52": 70.15,
-      "rsi10": 65.15998336756967,
-      "change": 0.8250000000000028,
-      "changePct": 1.3242375601926204
+      "rsi10": 65.09048521829854,
+      "change": 0.8100000000000023,
+      "changePct": 1.3001605136436556
     },
     "XLI": {
       "name": "Industrials",
       "category": "Industries",
-      "price": 169.15,
+      "price": 169.13,
       "prevClose": 169.66,
       "low52": 154.98,
       "high52": 188.19,
-      "rsi10": 59.96224662378979,
-      "change": -0.5099999999999909,
-      "changePct": -0.30060120240480437
+      "rsi10": 59.88736362408202,
+      "change": -0.5300000000000011,
+      "changePct": -0.3123894848520603
     },
     "XLP": {
       "name": "Consumer Staples",
       "category": "Industries",
-      "price": 89.235,
+      "price": 89.24,
       "prevClose": 89.29,
       "low52": 76.51,
       "high52": 93.75,
-      "rsi10": 53.65783760582026,
-      "change": -0.05500000000000682,
-      "changePct": -0.06159704334193217
+      "rsi10": 53.74960985825582,
+      "change": -0.05000000000001137,
+      "changePct": -0.05599731212903025
     },
     "XLU": {
       "name": "Utilities",
       "category": "Industries",
-      "price": 43.615,
+      "price": 43.59,
       "prevClose": 43.63,
       "low52": 39.03,
       "high52": 47.8,
-      "rsi10": 61.63080002106636,
-      "change": -0.015000000000000568,
-      "changePct": -0.03438001375201116
+      "rsi10": 61.08864549052924,
+      "change": -0.03999999999999915,
+      "changePct": -0.09168003667201496
     },
     "XLV": {
       "name": "Health Care",
       "category": "Industries",
-      "price": 181.74,
+      "price": 181.71,
       "prevClose": 181.35,
       "low52": 141.97,
       "high52": 192.32,
-      "rsi10": 58.11109600617394,
-      "change": 0.3900000000000148,
-      "changePct": 0.21505376344086446
+      "rsi10": 57.999680329396824,
+      "change": 0.36000000000001364,
+      "changePct": 0.1985111662531125
     },
     "XLF": {
       "name": "Financials",
       "category": "Industries",
-      "price": 55.96,
+      "price": 55.97,
       "prevClose": 55.98,
       "low52": 47.67,
       "high52": 60.04,
-      "rsi10": 58.01431631541801,
-      "change": -0.01999999999999602,
-      "changePct": -0.035727045373346034
+      "rsi10": 58.148802432620435,
+      "change": -0.00999999999999801,
+      "changePct": -0.017863522686667466
     },
     "XLY": {
       "name": "Consumer Discretionary",
       "category": "Industries",
-      "price": 118.435,
+      "price": 118.42,
       "prevClose": 118.51,
       "low52": 105.19,
       "high52": 125.01,
-      "rsi10": 56.93952698109962,
-      "change": -0.07500000000000284,
-      "changePct": -0.06328579866677897
+      "rsi10": 56.842980569393845,
+      "change": -0.09000000000000341,
+      "changePct": -0.07594295840013254
     },
     "XLRE": {
       "name": "Real Estate",
       "category": "Industries",
-      "price": 44.875,
+      "price": 44.87,
       "prevClose": 45.18,
       "low52": 39.9,
       "high52": 46.455,
-      "rsi10": 67.66074458641998,
-      "change": -0.3049999999999997,
-      "changePct": -0.6750774679061489
+      "rsi10": 67.53446664044571,
+      "change": -0.3100000000000023,
+      "changePct": -0.6861443116423227
     },
     "CL": {
       "name": "Oil (WTI Crude)",
@@ -412,57 +412,57 @@
     "NG": {
       "name": "Natural Gas",
       "category": "Commodities",
-      "price": 2.781,
+      "price": 2.793,
       "prevClose": 2.771,
       "low52": 2.483,
       "high52": 7.827,
-      "rsi10": 23.555158252329065,
-      "change": 0.010000000000000231,
-      "changePct": 0.36088054853844476
+      "rsi10": 23.759021461769223,
+      "change": 0.02200000000000024,
+      "changePct": 0.7939372067845563
     },
     "GLD": {
       "name": "Gold",
       "category": "Commodities",
-      "price": 324.25,
+      "price": 324.24,
       "prevClose": 329.02,
       "low52": 313.96,
       "high52": 509.7,
-      "rsi10": 34.3713585262376,
-      "change": -4.769999999999982,
-      "changePct": -1.449759893015612
+      "rsi10": 34.36274196712081,
+      "change": -4.779999999999973,
+      "changePct": -1.4527992219317887
     },
     "SI": {
       "name": "Silver",
       "category": "Commodities",
-      "price": 41.36,
+      "price": 41.395,
       "prevClose": 41.894,
       "low52": 40.052,
       "high52": 121.3,
-      "rsi10": 40.87905297144093,
-      "change": -0.5339999999999989,
-      "changePct": -1.2746455339666785
+      "rsi10": 41.02857297510535,
+      "change": -0.4989999999999952,
+      "changePct": -1.1911013510287782
     },
     "PL": {
       "name": "Platinum",
       "category": "Commodities",
-      "price": 1382.4,
+      "price": 1385.1,
       "prevClose": 1364.9,
       "low52": 1241.4,
       "high52": 2852.4,
-      "rsi10": 59.181605448423326,
-      "change": 17.5,
-      "changePct": 1.2821452121034582
+      "rsi10": 59.614941067716764,
+      "change": 20.199999999999818,
+      "changePct": 1.4799619019708166
     },
     "HG": {
       "name": "Copper",
       "category": "Commodities",
-      "price": 5.4365,
+      "price": 5.44,
       "prevClose": 5.4535,
       "low52": 5.191,
       "high52": 6.83,
-      "rsi10": 47.668169789094925,
-      "change": -0.017000000000000348,
-      "changePct": -0.3117264142293963
+      "rsi10": 47.95730123244077,
+      "change": -0.013499999999999623,
+      "changePct": -0.24754744659392092
     },
     "CORECPI": {
       "name": "Core",
@@ -501,7 +501,7 @@
       "prevClose": 4.14,
       "low52": 3.62,
       "high52": 4.14,
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-28",
       "change": 0.0,
       "changePct": null
     },
@@ -544,233 +544,233 @@
     "TQQQ": {
       "name": "3x Nasdaq 100",
       "category": "Leveraged ETFs",
-      "price": 53.0,
+      "price": 53.01,
       "prevClose": 54.01,
       "low52": 37.32,
       "high52": 88.09,
-      "rsi10": 54.920210052849065,
-      "change": -1.009999999999998,
-      "changePct": -1.870024069616738
+      "rsi10": 54.94843760224671,
+      "change": -1.0,
+      "changePct": -1.8515089798185502
     },
     "SOXL": {
       "name": "3x Semiconductors",
       "category": "Leveraged ETFs",
-      "price": 37.115,
+      "price": 37.2,
       "prevClose": 39.4882,
       "low52": 24.61,
       "high52": 302.0,
-      "rsi10": 45.18066755940966,
-      "change": -2.373199999999997,
-      "changePct": -6.0098966273469
+      "rsi10": 45.290183938926695,
+      "change": -2.2881999999999962,
+      "changePct": -5.794642450149656
     },
     "SPXL": {
       "name": "3x S&P 500",
       "category": "Leveraged ETFs",
-      "price": 227.98,
+      "price": 227.93,
       "prevClose": 230.434,
       "low52": 168.04,
       "high52": 303.18,
-      "rsi10": 56.4052648503809,
-      "change": -2.4540000000000077,
-      "changePct": -1.064947013027595
+      "rsi10": 56.3581692813426,
+      "change": -2.5039999999999907,
+      "changePct": -1.0866451999270943
     },
     "TNA": {
       "name": "3x Small-Cap",
       "category": "Leveraged ETFs",
       "price": 48.4,
-      "prevClose": 48.76196,
+      "prevClose": 48.762,
       "low52": 39.5,
       "high52": 77.24,
-      "rsi10": 46.868767726579996,
-      "change": -0.3619600000000034,
-      "changePct": -0.7422999403633557
+      "rsi10": 46.868767726647434,
+      "change": -0.3620000000000019,
+      "changePct": -0.742381362536404
     },
     "UDOW": {
       "name": "3x Dow Jones",
       "category": "Leveraged ETFs",
-      "price": 58.385,
+      "price": 58.39,
       "prevClose": 58.48,
       "low52": 46.25,
       "high52": 79.26,
-      "rsi10": 55.54787612413789,
-      "change": -0.09499999999999886,
-      "changePct": -0.16244870041040027
+      "rsi10": 55.57040131218307,
+      "change": -0.0899999999999963,
+      "changePct": -0.15389876880984588
     },
     "TECL": {
       "name": "3x Technology",
       "category": "Leveraged ETFs",
-      "price": 96.41,
+      "price": 96.32,
       "prevClose": 98.17,
       "low52": 74.51,
       "high52": 275.4,
-      "rsi10": 51.709185181536576,
-      "change": -1.7600000000000051,
-      "changePct": -1.7928083936029404
+      "rsi10": 51.61038780941556,
+      "change": -1.8500000000000085,
+      "changePct": -1.8844860955485432
     },
     "QLD": {
       "name": "2x Nasdaq 100",
       "category": "Leveraged ETFs",
-      "price": 76.36,
+      "price": 76.4,
       "prevClose": 77.29,
       "low52": 56.6,
       "high52": 101.62,
-      "rsi10": 55.72827603285568,
-      "change": -0.9300000000000068,
-      "changePct": -1.2032604476646447
+      "rsi10": 55.844210892426936,
+      "change": -0.8900000000000006,
+      "changePct": -1.1515073101306728
     },
     "SSO": {
       "name": "2x S&P 500",
       "category": "Leveraged ETFs",
-      "price": 63.11,
+      "price": 63.12,
       "prevClose": 63.55,
       "low52": 48.63,
       "high52": 72.8,
-      "rsi10": 57.78308933839808,
-      "change": -0.4399999999999977,
-      "changePct": -0.6923682140047127
+      "rsi10": 57.83511457735564,
+      "change": -0.4299999999999997,
+      "changePct": -0.6766325727773359
     },
     "USD": {
       "name": "2x Semiconductors",
       "category": "Leveraged ETFs",
-      "price": 43.34,
+      "price": 43.35,
       "prevClose": 44.86,
       "low52": 34.0,
       "high52": 116.5,
-      "rsi10": 49.49960134733886,
-      "change": -1.519999999999996,
-      "changePct": -3.3883192153365993
+      "rsi10": 49.52054211780758,
+      "change": -1.509999999999998,
+      "changePct": -3.3660276415514945
     },
     "BTC": {
       "name": "Bitcoin",
       "category": "Crypto",
-      "price": 47888.44,
+      "price": 48008.16,
       "prevClose": 48965.51,
       "low52": 40863.93,
       "high52": 97860.6,
-      "rsi10": 46.675217083056516,
-      "change": -1077.0699999999997,
-      "changePct": -2.199650325300395
+      "rsi10": 47.184193794005914,
+      "change": -957.3499999999985,
+      "changePct": -1.9551516975928496
     },
     "ETH": {
       "name": "Ethereum",
       "category": "Crypto",
-      "price": 1532.51,
+      "price": 1535.04,
       "prevClose": 1572.8462,
       "low52": 1245.5219,
       "high52": 3397.8977,
-      "rsi10": 49.339177193434416,
-      "change": -40.33619999999996,
-      "changePct": -2.564535553444447
+      "rsi10": 49.727784681320124,
+      "change": -37.80619999999999,
+      "changePct": -2.403680665026242
     },
     "BNB": {
       "name": "Binance",
       "category": "Crypto",
-      "price": 457.7,
+      "price": 457.1,
       "prevClose": 462.37494,
       "low52": 407.5902,
       "high52": 954.85834,
-      "rsi10": 46.5592815993033,
-      "change": -4.674939999999992,
-      "changePct": -1.011071231498839
+      "rsi10": 46.176672401936784,
+      "change": -5.274939999999958,
+      "changePct": -1.1408360496353853
     },
     "XRP": {
       "name": "Ripple",
       "category": "Crypto",
-      "price": 0.7461,
+      "price": 0.7504,
       "prevClose": 0.7722208,
       "low52": 0.684263,
       "high52": 2.410264,
-      "rsi10": 37.33342992708929,
-      "change": -0.026120800000000055,
-      "changePct": -3.3825558700309566
+      "rsi10": 38.11390914769733,
+      "change": -0.021820800000000085,
+      "changePct": -2.8257203121179963
     },
     "SOL": {
       "name": "Solana",
       "category": "Crypto",
-      "price": 58.94,
+      "price": 59.27,
       "prevClose": 60.013065,
       "low52": 53.003376,
       "high52": 148.216,
-      "rsi10": 45.20405048485788,
-      "change": -1.0730649999999997,
-      "changePct": -1.788052318274358
+      "rsi10": 46.390658150513296,
+      "change": -0.7430649999999943,
+      "changePct": -1.2381720547017472
     },
     "TRX": {
       "name": "Tron",
       "category": "Crypto",
-      "price": 0.28667152,
+      "price": 0.28583038,
       "prevClose": 0.2843514,
       "low52": 0.254308,
       "high52": 0.376332,
-      "rsi10": 59.11961159133525,
-      "change": 0.0023201200000000366,
-      "changePct": 0.8159340871893184
+      "rsi10": 57.51624530168348,
+      "change": 0.0014789800000000186,
+      "changePct": 0.5201240437008536
     },
     "DOGE": {
       "name": "Dogecoin",
       "category": "Crypto",
-      "price": 0.04606,
+      "price": 0.0462,
       "prevClose": 0.04747675,
       "low52": 0.04182,
       "high52": 0.156091,
-      "rsi10": 38.07348372907305,
-      "change": -0.0014167500000000013,
-      "changePct": -2.9840922135571657
+      "rsi10": 38.49339175384678,
+      "change": -0.00127675,
+      "changePct": -2.689211034874961
     },
     "ZEC": {
       "name": "Zcash",
       "category": "Crypto",
-      "price": 855.6,
+      "price": 866.03,
       "prevClose": 815.4849,
       "low52": 188.6178,
       "high52": 1683.5485,
-      "rsi10": 62.83464385473354,
-      "change": 40.115099999999984,
-      "changePct": 4.919171403418998
+      "rsi10": 63.79033892908106,
+      "change": 50.545099999999934,
+      "changePct": 6.198165042663573
     },
     "ADA": {
       "name": "Cardano",
       "category": "Crypto",
-      "price": 0.12209,
+      "price": 0.12267,
       "prevClose": 0.12333064,
       "low52": 0.113738,
       "high52": 0.435735,
-      "rsi10": 38.50000689036427,
-      "change": -0.0012406400000000012,
-      "changePct": -1.0059462920163242
+      "rsi10": 39.305070478213445,
+      "change": -0.000660640000000004,
+      "changePct": -0.5356657518358787
     },
     "XMR": {
       "name": "Monero",
       "category": "Crypto",
-      "price": 391.06912,
+      "price": 393.495,
       "prevClose": 392.5259,
       "low52": 240.37422,
       "high52": 798.91486,
-      "rsi10": 54.496941032181724,
-      "change": -1.4567799999999806,
-      "changePct": -0.37112965029822975
+      "rsi10": 55.61883910743874,
+      "change": 0.9691000000000258,
+      "changePct": 0.24688816712477024
     },
     "LTC": {
       "name": "Litecoin",
       "category": "Crypto",
-      "price": 39.492,
+      "price": 39.579,
       "prevClose": 39.82641,
       "low52": 31.291931,
       "high52": 84.75397,
-      "rsi10": 39.619206850903744,
-      "change": -0.3344100000000054,
-      "changePct": -0.8396689533402668
+      "rsi10": 40.02920368868721,
+      "change": -0.24741000000000213,
+      "changePct": -0.6212209435899507
     },
     "AVAX": {
       "name": "Avalanche",
       "category": "Crypto",
-      "price": 5.496,
+      "price": 5.511,
       "prevClose": 5.631413,
       "low52": 5.04378,
       "high52": 14.910005,
-      "rsi10": 35.11696323743719,
-      "change": -0.13541299999999978,
-      "changePct": -2.40460076360941
+      "rsi10": 35.55223670078887,
+      "change": -0.1204130000000001,
+      "changePct": -2.138237774427132
     }
   }
 }
